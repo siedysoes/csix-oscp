@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="CSIX OSCP banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071018"/>
+      <stop offset="1" stop-color="#0d2430"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect x="0" y="296" width="1200" height="4" fill="url(#line)"/>
+  <g fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <path d="M600 44s8-4 8-10V22l-8-3-8 3v12c0 6 8 10 8 10z"/>
+    <path d="M596 32h8M600 28v8"/>
+  </g>
+  <text x="600" y="132" text-anchor="middle" fill="#e8f8fc" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="2">CSIX OSCP</text>
+  <text x="600" y="182" text-anchor="middle" fill="#22d3ee" font-family="Segoe UI, Arial, sans-serif" font-size="27">Bilingual EN / ID study guides</text>
+  <text x="600" y="230" text-anchor="middle" fill="#9fb6c1" font-family="Segoe UI, Arial, sans-serif" font-size="20">Method · Judgment · Evidence · Defense — authorized testing only</text>
+</svg>
