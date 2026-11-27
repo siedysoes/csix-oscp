@@ -51,7 +51,7 @@ depth and structure; never copy its sentences or cases.
   official-source citation — and prefer "verify on the official page".
   Vendor statistics and learner quotes are **marketing claims**, not guarantees.
 - Education, **not legal, financial, tax, or regulatory advice**.
-- Companion CSIX links MUST use `https://siedysoes.github.io/...` placeholders.
+- Companion CSIX links MUST use working published URLs under `https://siedysoes.github.io/csix-oscp/` (hash routes are acceptable); no owner placeholders remain.
   Never hardcode a GitHub owner.
 - Internal relative Markdown link **text** must exactly match a title in
   `topics.json` for the same language; the **path** must be the target article's

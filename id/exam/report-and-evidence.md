@@ -533,12 +533,12 @@ Artikel ini hanya edukasi. Ia bukan nasihat hukum, keuangan, pajak, atau regulas
 
 ## Sumber pendamping
 
-Tautan situs publik berikut memakai placeholder `siedysoes`; ganti dengan nama pemilik repositori saat publikasi. Jangan menyalin placeholder apa adanya ke catatan belajar Anda.
+Tautan situs publik berikut memakai alamat final.
 
-- [Peta Metodologi: Dari Lingkup ke Laporan](https://siedysoes.github.io/csix-oscp/id/fundamentals/methodology-map/) — menempatkan laporan dalam siklus penilaian.
-- [Lingkup, Otorisasi & Etika](https://siedysoes.github.io/csix-oscp/id/fundamentals/scope-and-ethics/) — dasar batas dan izin yang melindungi pelaporan.
-- [Format Ujian & Domain OSCP](https://siedysoes.github.io/csix-oscp/id/exam/exam-format/) — konteks ujian; selalu verifikasi ketentuan resmi terbaru.
-- [Membangun Portofolio yang Aman](https://siedysoes.github.io/csix-oscp/id/career/safe-portfolio/) — berbagi contoh laporan tanpa membocorkan data.
+- [Peta Metodologi: Dari Lingkup ke Laporan](https://siedysoes.github.io/csix-oscp/#/id/fundamentals/methodology-map) — menempatkan laporan dalam siklus penilaian.
+- [Lingkup, Otorisasi & Etika](https://siedysoes.github.io/csix-oscp/#/id/fundamentals/scope-and-ethics) — dasar batas dan izin yang melindungi pelaporan.
+- [Format Ujian & Domain OSCP](https://siedysoes.github.io/csix-oscp/#/id/exam/exam-format) — konteks ujian; selalu verifikasi ketentuan resmi terbaru.
+- [Membangun Portofolio yang Aman](https://siedysoes.github.io/csix-oscp/#/id/career/safe-portfolio) — berbagi contoh laporan tanpa membocorkan data.
 
 ## Lihat juga
 

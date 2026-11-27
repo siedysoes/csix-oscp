@@ -66,7 +66,7 @@ not skimmed.
 
 | Article | You'll learn |
 |---------|--------------|
-| [OSCP Exam Format & Domains](en/exam/exam-format.md) | How to verify current format and domain information officially |
+| [OSCP Exam Format & Domains](en/exam/exam-format.md) | How to verify current format officially, plus a PEN-200 objective map |
 | [Labs, CTFs & Cyber Ranges](en/exam/labs-and-ranges.md) | Safe lab design, isolation, snapshots, and cleanup |
 | [Core Domains: Linux, AD, Web, Binary](en/exam/core-domains.md) | Conceptual maps with evidence questions and defensive takeaways |
 | [Report Writing & Evidence](en/exam/report-and-evidence.md) | Turning observations into clear, reviewable evidence and reports |

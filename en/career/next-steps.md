@@ -214,8 +214,8 @@ fix?* Authorisation governs the lab as much as a client engagement.
 
 ### Companion reading
 
-- [Scope, Authorization & Ethics](https://siedysoes.github.io/csix-oscp/fundamentals/scope-and-ethics/)
-- [Report Writing & Evidence](https://siedysoes.github.io/csix-oscp/exam/report-and-evidence/)
+- [Scope, Authorization & Ethics](https://siedysoes.github.io/csix-oscp/#/en/fundamentals/scope-and-ethics)
+- [Report Writing & Evidence](https://siedysoes.github.io/csix-oscp/#/en/exam/report-and-evidence)
 
 ---
 
@@ -677,11 +677,11 @@ weights as fact.
 - **FIRST CVSS** — [first.org/cvss](https://www.first.org/cvss/). A scoring standard, not a business decision; check specification.
 - **Your organisation's policies, signed scope, and applicable law** prevail over any public guide or credential.
 
-Companion pages (replace `siedysoes` when deploying):
+Companion pages on the published site:
 
-- [Careers After OSCP](https://siedysoes.github.io/csix-oscp/career/oscp-careers/)
-- [Building a Safe Portfolio](https://siedysoes.github.io/csix-oscp/career/safe-portfolio/)
-- [Scope, Authorization & Ethics](https://siedysoes.github.io/csix-oscp/fundamentals/scope-and-ethics/)
+- [Careers After OSCP](https://siedysoes.github.io/csix-oscp/#/en/career/oscp-careers)
+- [Building a Safe Portfolio](https://siedysoes.github.io/csix-oscp/#/en/career/safe-portfolio)
+- [Scope, Authorization & Ethics](https://siedysoes.github.io/csix-oscp/#/en/fundamentals/scope-and-ethics)
 
 This article is for education. It is not legal, financial, tax, or regulatory
 advice and does not replace official issuer material, an authorised engagement

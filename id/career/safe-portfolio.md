@@ -533,13 +533,13 @@ Artikel ini hanya untuk pembelajaran. Ia tidak menggantikan materi resmi, perjan
 
 ## Tautan pendamping
 
-Halaman berikut memakai placeholder `https://siedysoes.github.io/...`; ganti pemilik repositori sebelum penempatan:
+Halaman pendamping pada situs publik:
 
-- [Membangun Portofolio yang Aman](https://siedysoes.github.io/csix-oscp/id/career/safe-portfolio.html)
-- [Karier Setelah OSCP](https://siedysoes.github.io/csix-oscp/id/career/oscp-careers.html)
-- [Sertifikasi & Skill Berikutnya](https://siedysoes.github.io/csix-oscp/id/career/next-steps.html)
-- [Penulisan Laporan & Bukti](https://siedysoes.github.io/csix-oscp/id/exam/report-and-evidence.html)
-- [Lab, CTF & Cyber Range](https://siedysoes.github.io/csix-oscp/id/exam/labs-and-ranges.html)
+- [Membangun Portofolio yang Aman](https://siedysoes.github.io/csix-oscp/#/id/career/safe-portfolio)
+- [Karier Setelah OSCP](https://siedysoes.github.io/csix-oscp/#/id/career/oscp-careers)
+- [Sertifikasi & Skill Berikutnya](https://siedysoes.github.io/csix-oscp/#/id/career/next-steps)
+- [Penulisan Laporan & Bukti](https://siedysoes.github.io/csix-oscp/#/id/exam/report-and-evidence)
+- [Lab, CTF & Cyber Range](https://siedysoes.github.io/csix-oscp/#/id/exam/labs-and-ranges)
 
 ## Lihat juga
 

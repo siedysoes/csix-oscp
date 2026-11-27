@@ -782,4 +782,4 @@ dari penerbit.
 - [Penulisan Laporan & Bukti](report-and-evidence.md)
 - [Karier Setelah OSCP](../career/oscp-careers.md)
 - [Sertifikasi & Skill Berikutnya](../career/next-steps.md)
-- [Costs, Validity & CPD](https://siedysoes.github.io/csix-oscp/en/exam/cost-validity.md) — edisi Bahasa Inggris.
+- [Costs, Validity & CPD](https://siedysoes.github.io/csix-oscp/#/en/exam/cost-validity) — edisi Bahasa Inggris.

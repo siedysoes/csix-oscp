@@ -515,12 +515,12 @@ Artikel ini hanya edukasi, bukan nasihat hukum, keuangan, pajak, atau regulasi, 
 
 ## Sumber pendamping
 
-Tautan edisi situs berikut memakai placeholder `siedysoes`; ganti dengan nama pemilik repositori saat publikasi. Jangan menyalin placeholder apa adanya ke catatan belajar Anda.
+Tautan edisi situs berikut memakai alamat publik final.
 
-- [Peta Metodologi: Dari Lingkup ke Laporan](https://siedysoes.github.io/csix-oscp/id/fundamentals/methodology-map/) — edisi web dari artikel ini.
-- [Lingkup, Otorisasi & Etika](https://siedysoes.github.io/csix-oscp/id/fundamentals/scope-and-ethics/) — pendalaman izin dan batas.
-- [Penulisan Laporan & Bukti](https://siedysoes.github.io/csix-oscp/id/exam/report-and-evidence/) — mengubah pengamatan menjadi bukti yang rapi.
-- [Lab, CTF & Cyber Range](https://siedysoes.github.io/csix-oscp/id/exam/labs-and-ranges/) — tempat aman untuk melatih alur ini.
+- [Peta Metodologi: Dari Lingkup ke Laporan](https://siedysoes.github.io/csix-oscp/#/id/fundamentals/methodology-map) — edisi web dari artikel ini.
+- [Lingkup, Otorisasi & Etika](https://siedysoes.github.io/csix-oscp/#/id/fundamentals/scope-and-ethics) — pendalaman izin dan batas.
+- [Penulisan Laporan & Bukti](https://siedysoes.github.io/csix-oscp/#/id/exam/report-and-evidence) — mengubah pengamatan menjadi bukti yang rapi.
+- [Lab, CTF & Cyber Range](https://siedysoes.github.io/csix-oscp/#/id/exam/labs-and-ranges) — tempat aman untuk melatih alur ini.
 
 ## Lihat juga
 

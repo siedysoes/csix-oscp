@@ -480,7 +480,7 @@ Artikel ini adalah bahan belajar, bukan pengganti materi resmi, kontrak engageme
 
 ### Edisi bahasa pendamping
 
-- [Labs, CTFs & Cyber Ranges](https://siedysoes.github.io/csix-oscp/en/exam/labs-and-ranges.md) — edisi Bahasa Inggris.
+- [Labs, CTFs & Cyber Ranges](https://siedysoes.github.io/csix-oscp/#/en/exam/labs-and-ranges) — edisi Bahasa Inggris.
 - [CSIX OSCP](https://siedysoes.github.io/csix-oscp/) — beranda situs.
 - [CSIX CPENT](https://siedysoes.github.io/csix-cpent/) dan [CSIX ECSA](https://siedysoes.github.io/csix-ecsa/) — catatan pendamping jalur sertifikasi lain.
 

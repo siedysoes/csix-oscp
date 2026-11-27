@@ -738,7 +738,7 @@ judgement.
 
 ## Companion resources
 
-Companion pages use placeholder URLs; replace `siedysoes` at deployment time:
+Companion pages on the published site:
 
 - [CSIX OSCP study library](https://siedysoes.github.io/csix-oscp/)
 - [CSIX CPENT practical path](https://siedysoes.github.io/csix-cpent/)

@@ -595,12 +595,11 @@ Feedback:       [what a reviewer changed, if any]
 
 ### Companion resources
 
-Exact-title companion pages will be available at placeholder paths; replace
-`siedysoes` with the publishing account when deploying:
+Companion pages with exact titles on the published site:
 
-- [Building a Safe Portfolio](https://siedysoes.github.io/csix-oscp/en/career/safe-portfolio.md)
-- [Next Certifications & Skills](https://siedysoes.github.io/csix-oscp/en/career/next-steps.md)
-- [A Practical Study Plan](https://siedysoes.github.io/csix-oscp/en/exam/study-plan.md)
+- [Building a Safe Portfolio](https://siedysoes.github.io/csix-oscp/#/en/career/safe-portfolio)
+- [Next Certifications & Skills](https://siedysoes.github.io/csix-oscp/#/en/career/next-steps)
+- [A Practical Study Plan](https://siedysoes.github.io/csix-oscp/#/en/exam/study-plan)
 
 ---
 

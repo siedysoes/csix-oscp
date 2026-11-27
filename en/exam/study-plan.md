@@ -545,11 +545,11 @@ Verify on a schedule, not once. Revisit official pages before any purchase, book
 
 ## Companion resources
 
-Placeholder URLs for the site build; replace `siedysoes` when publishing.
+Companion guides on the published site:
 
-- English study plan: https://siedysoes.github.io/csix-oscp/en/exam/study-plan/
-- Versi Bahasa Indonesia: https://siedysoes.github.io/csix-oscp/id/exam/study-plan/
-- Labs and ranges companion: https://siedysoes.github.io/csix-oscp/en/exam/labs-and-ranges/
+- English study plan: https://siedysoes.github.io/csix-oscp/#/en/exam/study-plan
+- Versi Bahasa Indonesia: https://siedysoes.github.io/csix-oscp/#/id/exam/study-plan
+- Labs and ranges companion: https://siedysoes.github.io/csix-oscp/#/en/exam/labs-and-ranges
 
 ## See also
 

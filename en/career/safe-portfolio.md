@@ -690,11 +690,10 @@ material is withheld by design and that the decision is recorded.
 - [Careers After OSCP](oscp-careers.md)
 - [Next Certifications & Skills](next-steps.md)
 
-Companion guides on the published site (placeholder URLs — replace with the
-repository owner before deploying):
+Companion guides on the published site:
 
-- [Building a Safe Portfolio](https://siedysoes.github.io/csix-oscp/en/career/safe-portfolio.html)
-- [Careers After OSCP](https://siedysoes.github.io/csix-oscp/en/career/oscp-careers.html)
-- [Report Writing & Evidence](https://siedysoes.github.io/csix-oscp/en/exam/report-and-evidence.html)
-- [Scope, Authorization & Ethics](https://siedysoes.github.io/csix-oscp/en/fundamentals/scope-and-ethics.html)
-- [Next Certifications & Skills](https://siedysoes.github.io/csix-oscp/en/career/next-steps.html)
+- [Building a Safe Portfolio](https://siedysoes.github.io/csix-oscp/#/en/career/safe-portfolio)
+- [Careers After OSCP](https://siedysoes.github.io/csix-oscp/#/en/career/oscp-careers)
+- [Report Writing & Evidence](https://siedysoes.github.io/csix-oscp/#/en/exam/report-and-evidence)
+- [Scope, Authorization & Ethics](https://siedysoes.github.io/csix-oscp/#/en/fundamentals/scope-and-ethics)
+- [Next Certifications & Skills](https://siedysoes.github.io/csix-oscp/#/en/career/next-steps)

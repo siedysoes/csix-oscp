@@ -633,10 +633,10 @@ Weekend:   Self-review; update the verification log.
 Replace `siedysoes` only in published site configuration, never in notes you
 share as official material.
 
-- [What Is OSCP](https://siedysoes.github.io/csix-oscp/en/fundamentals/what-is-oscp.html) — web edition.
-- [OSCP vs CEH, CPENT & OSCP+](https://siedysoes.github.io/csix-oscp/en/fundamentals/oscp-vs-others.html) — comparing names by focus.
-- [A Practical Study Plan](https://siedysoes.github.io/csix-oscp/en/exam/study-plan.html) — weekly work.
-- [Careers After OSCP](https://siedysoes.github.io/csix-oscp/en/career/oscp-careers.html) — roles and evidence.
+- [What Is OSCP](https://siedysoes.github.io/csix-oscp/#/en/fundamentals/what-is-oscp) — web edition.
+- [OSCP vs CEH, CPENT & OSCP+](https://siedysoes.github.io/csix-oscp/#/en/fundamentals/oscp-vs-others) — comparing names by focus.
+- [A Practical Study Plan](https://siedysoes.github.io/csix-oscp/#/en/exam/study-plan) — weekly work.
+- [Careers After OSCP](https://siedysoes.github.io/csix-oscp/#/en/career/oscp-careers) — roles and evidence.
 
 ---
 

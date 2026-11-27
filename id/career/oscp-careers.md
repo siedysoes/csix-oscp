@@ -468,11 +468,11 @@ Masukan:       [apa yang diubah peninjau, jika ada]
 
 ### Sumber pendamping
 
-Halaman pendamping dengan judul persis tersedia pada jalur placeholder; ganti `siedysoes` dengan akun penerbit saat melakukan deploy:
+Halaman pendamping dengan judul persis pada situs publik:
 
-- [Membangun Portofolio yang Aman](https://siedysoes.github.io/csix-oscp/id/career/safe-portfolio.md)
-- [Sertifikasi & Skill Berikutnya](https://siedysoes.github.io/csix-oscp/id/career/next-steps.md)
-- [Biaya, Masa Berlaku & CPD](https://siedysoes.github.io/csix-oscp/id/exam/cost-validity.md)
+- [Membangun Portofolio yang Aman](https://siedysoes.github.io/csix-oscp/#/id/career/safe-portfolio)
+- [Sertifikasi & Skill Berikutnya](https://siedysoes.github.io/csix-oscp/#/id/career/next-steps)
+- [Biaya, Masa Berlaku & CPD](https://siedysoes.github.io/csix-oscp/#/id/exam/cost-validity)
 
 ---
 

@@ -736,14 +736,46 @@ authorised to test.
 
 ## Companion CSIX pages
 
-Published-site links use the `https://siedysoes.github.io/...` placeholder;
-replace the owner before publishing.
+Companion guides on the published site:
 
-- [Companion: A Practical Study Plan](https://siedysoes.github.io/csix-oscp/en/exam/study-plan.html)
-- [Companion: Labs, CTFs & Cyber Ranges](https://siedysoes.github.io/csix-oscp/en/exam/labs-and-ranges.html)
-- [Companion: Core Domains: Linux, AD, Web, Binary](https://siedysoes.github.io/csix-oscp/en/exam/core-domains.html)
-- [Companion: Costs, Validity & CPD](https://siedysoes.github.io/csix-oscp/en/exam/cost-validity.html)
-- [Companion: Scope, Authorization & Ethics](https://siedysoes.github.io/csix-oscp/en/fundamentals/scope-and-ethics.html)
+- [Companion: A Practical Study Plan](https://siedysoes.github.io/csix-oscp/#/en/exam/study-plan)
+- [Companion: Labs, CTFs & Cyber Ranges](https://siedysoes.github.io/csix-oscp/#/en/exam/labs-and-ranges)
+- [Companion: Core Domains: Linux, AD, Web, Binary](https://siedysoes.github.io/csix-oscp/#/en/exam/core-domains)
+- [Companion: Costs, Validity & CPD](https://siedysoes.github.io/csix-oscp/#/en/exam/cost-validity)
+- [Companion: Scope, Authorization & Ethics](https://siedysoes.github.io/csix-oscp/#/en/fundamentals/scope-and-ethics)
+
+## Mapping to the official PEN-200 objectives
+
+This is a **reading map**, not a syllabus copy. The left column follows broad
+topic areas on the OffSec PEN-200 page checked **27 Nov 2026**; wording can
+change. The middle column points to the CSIX article covering that area
+conceptually. The right column marks what we leave to the official course or an
+authorised lab.
+
+| Official PEN-200 topic area (page wording, 27 Nov 2026) | CSIX article | What we cover here | Not provided here |
+|---|---|---|---|
+| Introduction to cybersecurity and a learning strategy | [What Is OSCP](../fundamentals/what-is-oscp.md), [A Practical Study Plan](study-plan.md) | Fit, prerequisites, planning | Official module order or portal walkthrough |
+| Enumeration and information gathering, vulnerability scanning and assessment | [Methodology Map: From Scope to Report](../fundamentals/methodology-map.md), [Scope, Authorization & Ethics](../fundamentals/scope-and-ethics.md) | Scope, evidence, gates, stop rules | Scan commands, tool setup, target workflows |
+| Encryption and cryptography | [Core Domains: Linux, AD, Web, Binary](core-domains.md) | Why crypto matters to evidence, trust, and reporting | Algorithm drills or key-cracking procedures |
+| Web/application and client-side topics; password attacks; AV evasion mentioned on the page | [Core Domains: Linux, AD, Web, Binary](core-domains.md), [Labs, CTFs & Cyber Ranges](labs-and-ranges.md) | Concepts, evidence questions, defensive takeaways | Payloads, injection steps, evasion, password recipes |
+| Windows/Linux privilege escalation and lateral movement, pivoting and tunnelling | [Core Domains: Linux, AD, Web, Binary](core-domains.md), [Scope, Authorization & Ethics](../fundamentals/scope-and-ethics.md) | Why access boundaries matter and how to document them | Escalation recipes, pivoting steps, tunnelling setup |
+| Active Directory authentication and lateral movement | [Core Domains: Linux, AD, Web, Binary](core-domains.md) | Trust, identity, and evidence concepts | AD attack chains |
+| AWS cloud infrastructure | [Core Domains: Linux, AD, Web, Binary](core-domains.md), [Labs, CTFs & Cyber Ranges](labs-and-ranges.md) | Shared-responsibility thinking and safe cloud-lab hygiene | Cloud attack scripts |
+| Common tools and commands named by the page | [OSCP Exam Format & Domains](exam-format.md), [Labs, CTFs & Cyber Ranges](labs-and-ranges.md) | How to verify claims and run a safe lab session | Command syntax or weaponised usage |
+| Evidence gathering for proof of work and hands-on labs | [Report Writing & Evidence](report-and-evidence.md), [Building a Safe Portfolio](../career/safe-portfolio.md) | Evidence quality and disclosure | Exam submission mechanics as fact |
+
+**Reading route.** Work in this order: [What Is OSCP](../fundamentals/what-is-oscp.md) → [OSCP vs CEH, CPENT & OSCP+](../fundamentals/oscp-vs-others.md) → [Scope, Authorization & Ethics](../fundamentals/scope-and-ethics.md) → [Methodology Map: From Scope to Report](../fundamentals/methodology-map.md) → [OSCP Exam Format & Domains](exam-format.md) → [Labs, CTFs & Cyber Ranges](labs-and-ranges.md) → [Core Domains: Linux, AD, Web, Binary](core-domains.md) → [Report Writing & Evidence](report-and-evidence.md) → [A Practical Study Plan](study-plan.md) → [Costs, Validity & CPD](cost-validity.md). Then choose among [Careers After OSCP](../career/oscp-careers.md), [Building a Safe Portfolio](../career/safe-portfolio.md), and [Next Certifications & Skills](../career/next-steps.md). Treat each arrow as a gate: explain the previous checklist before moving on.
+
+**Verification log for this mapping.**
+
+| Date checked | Official source | Observation recorded | Confidence | Next review |
+|---|---|---|---|---|
+| 27 Nov 2026 | [PEN-200 page](https://www.offsec.com/courses/pen-200/) | Page lists the broad topic areas above and presents OSCP/OSCP+ branding | High for this dated observation; not a permanent policy statement | Before purchase, enrolment, or exam booking |
+
+This mapping is **unofficial**: it is not a syllabus copy, not testing
+permission, and not a course replacement. Where the official page names an
+offensive technique, we explain the idea, its evidence, and the defensive
+lesson — never the procedure.
 
 ## See also
 

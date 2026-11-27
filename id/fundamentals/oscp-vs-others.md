@@ -584,7 +584,7 @@ Jika tidak: saya mengonsumsi materi, bukan menghasilkan bukti.
 ```
 
 Lembar kerja pendamping tersedia di
-[Credential Decision Worksheet](https://siedysoes.github.io/csix-oscp/tools/credential-decision-worksheet/).
+[Credential Decision Worksheet](https://siedysoes.github.io/csix-oscp/#/id/fundamentals/oscp-vs-others).
 
 ---
 
@@ -674,4 +674,4 @@ dilakukan dengan otorisasi yang jelas.
 - [Karier Setelah OSCP](../career/oscp-careers.md)
 - [Membangun Portofolio yang Aman](../career/safe-portfolio.md)
 - [Sertifikasi & Skill Berikutnya](../career/next-steps.md)
-- Lembar kerja pendamping: [Credential Decision Worksheet](https://siedysoes.github.io/csix-oscp/tools/credential-decision-worksheet/)
+- Lembar kerja pendamping: [Credential Decision Worksheet](https://siedysoes.github.io/csix-oscp/#/id/fundamentals/oscp-vs-others)

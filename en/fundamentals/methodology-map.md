@@ -682,9 +682,8 @@ qualified professional's judgement.
 - [OSCP Exam Format & Domains](../exam/exam-format.md)
 - [Building a Safe Portfolio](../career/safe-portfolio.md)
 
-Companion guides on the published site (placeholder URLs — replace with the
-repository owner before deploying):
+Companion guides on the published site:
 
-- [Methodology Map: From Scope to Report](https://siedysoes.github.io/csix-oscp/en/fundamentals/methodology-map.html)
-- [Scope, Authorization & Ethics](https://siedysoes.github.io/csix-oscp/en/fundamentals/scope-and-ethics.html)
-- [Report Writing & Evidence](https://siedysoes.github.io/csix-oscp/en/exam/report-and-evidence.html)
+- [Methodology Map: From Scope to Report](https://siedysoes.github.io/csix-oscp/#/en/fundamentals/methodology-map)
+- [Scope, Authorization & Ethics](https://siedysoes.github.io/csix-oscp/#/en/fundamentals/scope-and-ethics)
+- [Report Writing & Evidence](https://siedysoes.github.io/csix-oscp/#/en/exam/report-and-evidence)

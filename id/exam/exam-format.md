@@ -471,14 +471,45 @@ Artikel ini bersifat edukatif. Ia bukan nasihat hukum, keuangan, pajak, atau reg
 
 ## Halaman pendamping CSIX
 
-Tautan di bawah memakai placeholder `siedysoes`; ganti dengan pemilik repositori saat publikasi.
+Tautan pendamping pada situs publik:
 
-- [Lab, CTF & Cyber Range](https://siedysoes.github.io/csix-oscp/id/exam/labs-and-ranges.html)
-- [Domain Inti: Linux, AD, Web, Binary](https://siedysoes.github.io/csix-oscp/id/exam/core-domains.html)
-- [Penulisan Laporan & Bukti](https://siedysoes.github.io/csix-oscp/id/exam/report-and-evidence.html)
-- [Rencana Belajar Praktis](https://siedysoes.github.io/csix-oscp/id/exam/study-plan.html)
-- [Biaya, Masa Berlaku & CPD](https://siedysoes.github.io/csix-oscp/id/exam/cost-validity.html)
-- [Lingkup, Otorisasi & Etika](https://siedysoes.github.io/csix-oscp/id/fundamentals/scope-and-ethics.html)
+- [Lab, CTF & Cyber Range](https://siedysoes.github.io/csix-oscp/#/id/exam/labs-and-ranges)
+- [Domain Inti: Linux, AD, Web, Binary](https://siedysoes.github.io/csix-oscp/#/id/exam/core-domains)
+- [Penulisan Laporan & Bukti](https://siedysoes.github.io/csix-oscp/#/id/exam/report-and-evidence)
+- [Rencana Belajar Praktis](https://siedysoes.github.io/csix-oscp/#/id/exam/study-plan)
+- [Biaya, Masa Berlaku & CPD](https://siedysoes.github.io/csix-oscp/#/id/exam/cost-validity)
+- [Lingkup, Otorisasi & Etika](https://siedysoes.github.io/csix-oscp/#/id/fundamentals/scope-and-ethics)
+
+## Pemetaan ke tujuan resmi PEN-200
+
+Ini **peta baca**, bukan salinan silabus. Kolom kiri mengikuti topik pada
+halaman PEN-200 OffSec yang dicek **27 Nov 2026**; kata-katanya dapat berubah.
+Kolom tengah menunjuk artikel CSIX untuk area tersebut. Kolom kanan menegaskan
+apa yang sengaja tidak kami sajikan.
+
+| Topik resmi PEN-200 (27 Nov 2026) | Artikel CSIX | Yang dibahas | Yang tidak disajikan |
+|---|---|---|---|
+| Pengantar keamanan dan strategi belajar | [Apa Itu OSCP](../fundamentals/what-is-oscp.md), [Rencana Belajar Praktis](study-plan.md) | Kecocokan, prasyarat, perencanaan | Urutan modul resmi |
+| Enumerasi, pengumpulan informasi, pemindaian kerentanan | [Peta Metodologi: Dari Lingkup ke Laporan](../fundamentals/methodology-map.md), [Lingkup, Otorisasi & Etika](../fundamentals/scope-and-ethics.md) | Lingkup, bukti, gerbang, STOP | Perintah pemindaian, pengaturan alat |
+| Enkripsi dan kriptografi | [Domain Inti: Linux, AD, Web, Binary](core-domains.md) | Peran kripto pada bukti dan kepercayaan | Latihan algoritma atau prosedur pemecahan kunci |
+| Web/client-side, password, dan penyebutan evasion di halaman | [Domain Inti: Linux, AD, Web, Binary](core-domains.md), [Lab, CTF & Cyber Range](labs-and-ranges.md) | Konsep, pertanyaan bukti, catatan pertahanan | Artefak ofensif, langkah injeksi, resep evasion |
+| Eskalasi hak, lateral movement, pivoting/tunnelling | [Domain Inti: Linux, AD, Web, Binary](core-domains.md), [Lingkup, Otorisasi & Etika](../fundamentals/scope-and-ethics.md) | Batas akses dan dokumentasinya | Resep eskalasi atau langkah pivoting |
+| Active Directory dan autentikasi | [Domain Inti: Linux, AD, Web, Binary](core-domains.md) | Konsep trust, identitas, bukti | Rantai serangan AD |
+| Infrastruktur AWS | [Domain Inti: Linux, AD, Web, Binary](core-domains.md), [Lab, CTF & Cyber Range](labs-and-ranges.md) | Tanggung jawab bersama, kebersihan lab cloud | Skrip enumerasi cloud |
+| Alat dan perintah yang disebut halaman | [Format Ujian & Domain OSCP](exam-format.md), [Lab, CTF & Cyber Range](labs-and-ranges.md) | Verifikasi klaim, sesi lab aman | Sintaks perintah atau penggunaan bersenjata |
+| Bukti kerja dan lab langsung | [Penulisan Laporan & Bukti](report-and-evidence.md), [Membangun Portofolio yang Aman](../career/safe-portfolio.md) | Kualitas bukti dan pengungkapan | Mekanisme pengiriman ujian sebagai fakta |
+
+**Rute baca.** [Apa Itu OSCP](../fundamentals/what-is-oscp.md) → [OSCP vs CEH, CPENT & OSCP+](../fundamentals/oscp-vs-others.md) → [Lingkup, Otorisasi & Etika](../fundamentals/scope-and-ethics.md) → [Peta Metodologi: Dari Lingkup ke Laporan](../fundamentals/methodology-map.md) → [Format Ujian & Domain OSCP](exam-format.md) → [Lab, CTF & Cyber Range](labs-and-ranges.md) → [Domain Inti: Linux, AD, Web, Binary](core-domains.md) → [Penulisan Laporan & Bukti](report-and-evidence.md) → [Rencana Belajar Praktis](study-plan.md) → [Biaya, Masa Berlaku & CPD](cost-validity.md), lalu pilih [Karier Setelah OSCP](../career/oscp-careers.md), [Membangun Portofolio yang Aman](../career/safe-portfolio.md), atau [Sertifikasi & Skill Berikutnya](../career/next-steps.md). Setiap panah adalah gerbang: jelaskan daftar keputusan artikel sebelumnya sebelum lanjut.
+
+**Log verifikasi pemetaan ini.**
+
+| Tanggal | Sumber resmi | Pengamatan | Keyakinan | Tinjau ulang |
+|---|---|---|---|---|
+| 27 Nov 2026 | [Halaman PEN-200](https://www.offsec.com/courses/pen-200/) | Halaman memuat area topik di atas dan merek OSCP/OSCP+ | Tinggi untuk pengamatan bertanggal, bukan kebijakan | Sebelum daftar atau pesan ujian |
+
+Pemetaan ini **tidak resmi**: bukan silabus, bukan izin pengujian, bukan
+pengganti kursus. Saat halaman resmi menyebut teknik ofensif, kami menjelaskan
+idenya, jejak buktinya, dan pelajaran pertahanannya — bukan prosedurnya.
 
 ## Lihat juga
 

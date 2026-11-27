@@ -577,14 +577,14 @@ Edukasi semata; bukan nasihat hukum, keuangan, pajak, atau regulasi.
 
 ## Sumber pendamping
 
-Tautan placeholder untuk proses build situs; ganti `siedysoes` saat publikasi.
+Tautan pendamping pada situs publik:
 
-- [Apa Itu OSCP](https://siedysoes.github.io/csix-oscp/id/fundamentals/what-is-oscp/)
-- [Format Ujian & Domain OSCP](https://siedysoes.github.io/csix-oscp/id/exam/exam-format/)
-- [Lab, CTF & Cyber Range](https://siedysoes.github.io/csix-oscp/id/exam/labs-and-ranges/)
-- [Domain Inti: Linux, AD, Web, Binary](https://siedysoes.github.io/csix-oscp/id/exam/core-domains/)
-- [Penulisan Laporan & Bukti](https://siedysoes.github.io/csix-oscp/id/exam/report-and-evidence/)
-- [Biaya, Masa Berlaku & CPD](https://siedysoes.github.io/csix-oscp/id/exam/cost-validity/)
+- [Apa Itu OSCP](https://siedysoes.github.io/csix-oscp/#/id/fundamentals/what-is-oscp)
+- [Format Ujian & Domain OSCP](https://siedysoes.github.io/csix-oscp/#/id/exam/exam-format)
+- [Lab, CTF & Cyber Range](https://siedysoes.github.io/csix-oscp/#/id/exam/labs-and-ranges)
+- [Domain Inti: Linux, AD, Web, Binary](https://siedysoes.github.io/csix-oscp/#/id/exam/core-domains)
+- [Penulisan Laporan & Bukti](https://siedysoes.github.io/csix-oscp/#/id/exam/report-and-evidence)
+- [Biaya, Masa Berlaku & CPD](https://siedysoes.github.io/csix-oscp/#/id/exam/cost-validity)
 
 ## Lihat juga
 

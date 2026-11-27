@@ -487,13 +487,13 @@ Artikel ini hanya edukasi, bukan nasihat hukum, keuangan, pajak, atau regulasi, 
 
 ### Sumber pendamping
 
-Tautan berikut memakai placeholder `siedysoes`; ganti dengan nama pemilik repositori saat publikasi.
+Tautan berikut memakai alamat situs publik final.
 
-- [Apa Itu OSCP](https://siedysoes.github.io/csix-oscp/id/fundamentals/what-is-oscp/) — edisi situs artikel ini.
-- [OSCP vs CEH, CPENT & OSCP+](https://siedysoes.github.io/csix-oscp/id/fundamentals/oscp-vs-others/) — perbandingan tanpa jaminan.
-- [Lingkup, Otorisasi & Etika](https://siedysoes.github.io/csix-oscp/id/fundamentals/scope-and-ethics/) — batas sebelum praktik.
-- [Rencana Belajar Praktis](https://siedysoes.github.io/csix-oscp/id/exam/study-plan/) — niat jadi jadwal terukur.
-- [Membangun Portofolio yang Aman](https://siedysoes.github.io/csix-oscp/id/career/safe-portfolio/) — berbagi bukti tanpa data orang lain.
+- [Apa Itu OSCP](https://siedysoes.github.io/csix-oscp/#/id/fundamentals/what-is-oscp) — edisi situs artikel ini.
+- [OSCP vs CEH, CPENT & OSCP+](https://siedysoes.github.io/csix-oscp/#/id/fundamentals/oscp-vs-others) — perbandingan tanpa jaminan.
+- [Lingkup, Otorisasi & Etika](https://siedysoes.github.io/csix-oscp/#/id/fundamentals/scope-and-ethics) — batas sebelum praktik.
+- [Rencana Belajar Praktis](https://siedysoes.github.io/csix-oscp/#/id/exam/study-plan) — niat jadi jadwal terukur.
+- [Membangun Portofolio yang Aman](https://siedysoes.github.io/csix-oscp/#/id/career/safe-portfolio) — berbagi bukti tanpa data orang lain.
 - [Metodologi Penetration Testing](https://siedysoes.github.io/csix-ecsa/id/fundamentals/pentest-methodology/) — pendekatan berfase di CSIX ECSA.
 
 ## Lihat juga

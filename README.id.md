@@ -67,7 +67,7 @@ dipelajari, bukan dibaca sekilas.
 
 | Artikel | Yang dipelajari |
 |---------|-----------------|
-| [Format Ujian & Domain OSCP](id/exam/exam-format.md) | Cara memverifikasi format dan domain terkini secara resmi |
+| [Format Ujian & Domain OSCP](id/exam/exam-format.md) | Cara memverifikasi format terkini secara resmi, plus pemetaan tujuan PEN-200 |
 | [Lab, CTF & Cyber Range](id/exam/labs-and-ranges.md) | Desain lab aman, isolasi, snapshot, dan pembersihan |
 | [Domain Inti: Linux, AD, Web, Binary](id/exam/core-domains.md) | Peta konsep dengan pertanyaan bukti dan catatan pertahanan |
 | [Penulisan Laporan & Bukti](id/exam/report-and-evidence.md) | Mengubah pengamatan menjadi bukti dan laporan yang jelas |

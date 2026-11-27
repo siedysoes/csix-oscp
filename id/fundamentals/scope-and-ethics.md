@@ -494,12 +494,12 @@ Item belum selesai:   [hipotesis + kriteria retes]
 - **Perjanjian engagement dan RoE yang ditandatangani** — otoritas tertinggi untuk sebuah proyek. Bila lebih ketat dari rujukan publik mana pun, ikuti yang paling ketat dan minta klarifikasi tertulis.
 - Verifikasi dilakukan berkala, bukan sekali. Catat tanggal pengecekan agar pembaca kemudian dapat membedakan fakta terkini dari ingatan yang usang.
 
-Tautan pendamping di bawah memakai placeholder `siedysoes`; ganti dengan nama pemilik repositori saat publikasi. Jangan menyalin placeholder apa adanya ke catatan belajar Anda.
+Tautan pendamping di bawah memakai alamat situs publik final.
 
-- [Peta Metodologi: Dari Lingkup ke Laporan](https://siedysoes.github.io/csix-oscp/id/fundamentals/methodology-map.md)
-- [Lab, CTF & Cyber Range](https://siedysoes.github.io/csix-oscp/id/exam/labs-and-ranges.md)
-- [Penulisan Laporan & Bukti](https://siedysoes.github.io/csix-oscp/id/exam/report-and-evidence.md)
-- [Membangun Portofolio yang Aman](https://siedysoes.github.io/csix-oscp/id/career/safe-portfolio.md)
+- [Peta Metodologi: Dari Lingkup ke Laporan](https://siedysoes.github.io/csix-oscp/#/id/fundamentals/methodology-map)
+- [Lab, CTF & Cyber Range](https://siedysoes.github.io/csix-oscp/#/id/exam/labs-and-ranges)
+- [Penulisan Laporan & Bukti](https://siedysoes.github.io/csix-oscp/#/id/exam/report-and-evidence)
+- [Membangun Portofolio yang Aman](https://siedysoes.github.io/csix-oscp/#/id/career/safe-portfolio)
 
 ## Lihat juga
 

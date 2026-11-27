@@ -529,11 +529,11 @@ Halaman di bawah dicek **27 Nov 2026**; nama dan kebijakan dapat berubah, jadi k
 
 Ganti `siedysoes` dengan pemilik repo saat deploy:
 
-- [Karier Setelah OSCP](https://siedysoes.github.io/csix-oscp/career/oscp-careers/)
-- [Membangun Portofolio yang Aman](https://siedysoes.github.io/csix-oscp/career/safe-portfolio/)
-- [OSCP vs CEH, CPENT & OSCP+](https://siedysoes.github.io/csix-oscp/fundamentals/oscp-vs-others/)
-- [Penulisan Laporan & Bukti](https://siedysoes.github.io/csix-oscp/exam/report-and-evidence/)
-- [Rencana Belajar Praktis](https://siedysoes.github.io/csix-oscp/exam/study-plan/)
+- [Karier Setelah OSCP](https://siedysoes.github.io/csix-oscp/#/id/career/oscp-careers)
+- [Membangun Portofolio yang Aman](https://siedysoes.github.io/csix-oscp/#/id/career/safe-portfolio)
+- [OSCP vs CEH, CPENT & OSCP+](https://siedysoes.github.io/csix-oscp/#/id/fundamentals/oscp-vs-others)
+- [Penulisan Laporan & Bukti](https://siedysoes.github.io/csix-oscp/#/id/exam/report-and-evidence)
+- [Rencana Belajar Praktis](https://siedysoes.github.io/csix-oscp/#/id/exam/study-plan)
 - [Sertifikasi & Skill Berikutnya](https://siedysoes.github.io/csix-ecsa/career/next-steps/)
 
 Artikel ini untuk edukasi, bukan nasihat hukum, keuangan, pajak, atau regulasi, dan tidak menggantikan materi resmi penerbit maupun perjanjian kegiatan berizin.
