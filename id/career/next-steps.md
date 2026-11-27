@@ -1,6 +1,6 @@
 # Sertifikasi & Skill Berikutnya
 
-> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, PEN-200, OSEP,
+> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, OSEP,
 > OSWA, OSED, OSEE, OffSec, Kali, CEH, CPENT, CISSP, CISM, eWPT, dan nama
 > lainnya adalah merek dagang milik pemiliknya. Situs ini tidak berafiliasi
 > dengan penerbit mana pun serta tidak memuat materi resmi, bocoran ujian, atau
@@ -76,7 +76,7 @@ Aturan praktisnya: **satu baris pada satu waktu**. Lima kesenjangan yang masing-
 
 ## 3. Jalur lanjutan OffSec: nama, fokus, dan kecocokan
 
-Pada pengecekan **27 Nov 2026**, halaman PEN-200 menampilkan **OSCP** dan **OSCP+** sebagai dua sebutan dengan ketentuan status dan pembaruan yang berbeda; halaman itu juga menyebut OSEP, OSWA, OSED, dan OSEE sebagai ujian yang tercantum dalam jalur pembaruan OSCP+. Halaman PEN-300, WEB-200, EXP-301, dan EXP-401 memuat kepanjangan nama yang digunakan di bawah. Semua detail di luar nama dan arah umum — termasuk aturan pembaruan — sebaiknya diverifikasi lagi di halaman masing-masing.
+Pada pengecekan **27 Nov 2026**, halaman resmi OffSec menampilkan **OSCP** dan **OSCP+** sebagai dua sebutan dengan ketentuan status dan pembaruan yang berbeda; halaman itu juga menyebut OSEP, OSWA, OSED, dan OSEE sebagai ujian yang tercantum dalam jalur pembaruan OSCP+. Halaman PEN-300, WEB-200, EXP-301, dan EXP-401 memuat kepanjangan nama yang digunakan di bawah. Semua detail di luar nama dan arah umum — termasuk aturan pembaruan — sebaiknya diverifikasi lagi di halaman masing-masing.
 
 | Kredensial | Nama resmi yang tercantum | Arah fokus menurut halaman penerbit | Cocok jika | Pertanyaan bukti sebelum mendaftar |
 |---|---|---|---|---|
@@ -509,7 +509,7 @@ Pemilik dan tinjauan:  __________________________
 
 Halaman di bawah dicek **27 Nov 2026**; nama dan kebijakan dapat berubah, jadi kunjungi langsung sebelum memutuskan. Artikel ini tidak menyebut durasi ujian, jumlah soal, nilai lulus, harga, aturan ulang, masa berlaku, angka CPE, atau bobot domain sebagai fakta.
 
-- **OffSec — PEN-200 / OSCP** — [halaman kursus](https://www.offsec.com/courses/pen-200/): menampilkan OSCP dan OSCP+ serta daftar ujian yang tercantum untuk pembaruan. Perlakukan rincian status dan pembaruan sebagai informasi bertanggal.
+- **OffSec — OSCP** — [halaman kursus](https://www.offsec.com/): menampilkan OSCP dan OSCP+ serta daftar ujian yang tercantum untuk pembaruan. Perlakukan rincian status dan pembaruan sebagai informasi bertanggal.
 - **OffSec — PEN-300 / OSEP** — [halaman kursus](https://www.offsec.com/courses/pen-300/): nama lengkap OffSec Experienced Penetration Tester dan fokus enterprise; halaman ini juga menyebut OSCE³.
 - **OffSec — WEB-200 / OSWA** — [halaman kursus](https://www.offsec.com/courses/web-200/): nama lengkap OffSec Web Assessor dan fokus penilaian web.
 - **OffSec — EXP-301 / OSED** — [halaman kursus](https://www.offsec.com/courses/exp-301/): nama lengkap OffSec Exploit Developer dan fokus analisis biner.

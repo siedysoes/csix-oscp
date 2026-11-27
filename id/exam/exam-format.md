@@ -1,6 +1,6 @@
 # Format Ujian & Domain OSCP
 
-> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, PEN-200, OffSec, Kali, dan nama kredensial atau produk lainnya adalah merek dagang milik pemiliknya. Situs ini tidak berafiliasi dengan maupun disetujui oleh OffSec, tidak memuat materi kursus resmi, tidak menyediakan bocoran soal (*exam dumps*), dan tidak mereproduksi lab. Artikel ini mengajarkan **proses verifikasi**, bukan fakta ujian. Halaman [PEN-200](https://offsec.com/courses/pen-200/) dicek pada **27 Nov 2026** dan dapat berubah; setiap rincian di bawah adalah **pengamatan bertanggal**, bukan janji permanen. Tidak ada perintah, *payload*, langkah eksploitasi, eskalasi hak, penghindaran deteksi, *pivoting*, atau weaponisasi di sini; setiap aktivitas praktis mengandaikan lab milik sendiri atau sistem dengan izin tertulis. Klaim vendor adalah **pemasaran**, bukan bukti format ujian maupun jaminan hasil. Ini **bukan nasihat hukum, keuangan, pajak, atau regulasi**.
+> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, OffSec, Kali, dan nama kredensial atau produk lainnya adalah merek dagang milik pemiliknya. Situs ini tidak berafiliasi dengan maupun disetujui oleh OffSec, tidak memuat materi kursus resmi, tidak menyediakan bocoran soal (*exam dumps*), dan tidak mereproduksi lab. Artikel ini mengajarkan **proses verifikasi**, bukan fakta ujian. Halaman [OSCP](https://www.offsec.com/) dicek pada **27 Nov 2026** dan dapat berubah; setiap rincian di bawah adalah **pengamatan bertanggal**, bukan janji permanen. Tidak ada perintah, *payload*, langkah eksploitasi, eskalasi hak, penghindaran deteksi, *pivoting*, atau weaponisasi di sini; setiap aktivitas praktis mengandaikan lab milik sendiri atau sistem dengan izin tertulis. Klaim vendor adalah **pemasaran**, bukan bukti format ujian maupun jaminan hasil. Ini **bukan nasihat hukum, keuangan, pajak, atau regulasi**.
 
 ## Tujuan belajar
 
@@ -22,7 +22,7 @@ Jika Anda belum bisa melakukan poin 2, 3, dan 7, Anda mungkin banyak tahu tentan
 
 Halaman berjudul "Format Ujian & Domain OSCP" lazimnya diisi sebuah daftar: berapa lama ujiannya, berapa mesin atau butir soalnya, berapa ambang lulusnya, berapa biayanya, bagaimana aturan mengulangnya, berapa lama sertifikat berlaku, dan berapa kredit pengembangan profesional yang diperoleh. Artikel ini tidak melakukan itu, dan alasannya bukan kelalaian.
 
-Saat halaman [PEN-200](https://offsec.com/courses/pen-200/) dicek pada **27 Nov 2026**, halaman itu menampilkan label **OSCP** dan **OSCP+**. Itu adalah **pengamatan sempit bertanggal**, bukan pernyataan bahwa segala sesuatu di sekitar kedua label itu bersifat tetap. Halaman dapat direvisi, tautan dapat dipindah, dan dokumen pendamping dapat diganti. Karena itu kami tidak mengubah apa yang kami lihat pada satu hari menjadi hukum untuk semua hari.
+Saat halaman [OSCP](https://www.offsec.com/) dicek pada **27 Nov 2026**, halaman itu menampilkan label **OSCP** dan **OSCP+**. Itu adalah **pengamatan sempit bertanggal**, bukan pernyataan bahwa segala sesuatu di sekitar kedua label itu bersifat tetap. Halaman dapat direvisi, tautan dapat dipindah, dan dokumen pendamping dapat diganti. Karena itu kami tidak mengubah apa yang kami lihat pada satu hari menjadi hukum untuk semua hari.
 
 Aturan editorialnya ketat: **tidak mengarang durasi, jumlah mesin atau soal, nilai lulus, harga, aturan ulang, masa berlaku, angka CPE, rincian penilaian, atau bobot domain.** Kami tidak akan "mengubah" angka dari situs persiapan menjadi fakta, juga tidak menulis angka yang terlihat masuk akal "hanya sebagai contoh"—karena yang diingat pembaca adalah angkanya, bukan catatan kaki di belakangnya. Dalam contoh di artikel ini, penanda `[N]` berarti **sebuah nilai yang tidak kami ketahui**, bukan nilai tersebut. Bila Anda melihat `[N]`, jangan menerjemahkannya menjadi bilangan; terjemahkan menjadi "perlu dicek".
 
@@ -43,7 +43,7 @@ Tidak semua sumber setara. Sebelum memakai sebuah klaim, tentukan dulu tangga te
 
 | Tingkat | Jenis sumber | Contoh untuk OSCP | Perlakuan |
 |---|---|---|---|
-| 1 | Halaman sertifikasi dan *exam guide*/FAQ bertanggal di domain penerbit | Halaman di `offsec.com`, termasuk [PEN-200](https://offsec.com/courses/pen-200/) dan dokumen panduan ujian yang bertaut darinya | Dasar keputusan; kutip dan simpan tanggalnya |
+| 1 | Halaman sertifikasi dan *exam guide*/FAQ bertanggal di domain penerbit | Halaman di `offsec.com`, termasuk [OSCP](https://www.offsec.com/) dan dokumen panduan ujian yang bertaut darinya | Dasar keputusan; kutip dan simpan tanggalnya |
 | 2 | Komunikasi tertulis resmi | Balasan *support* OffSec, portal kandidat, konfirmasi tertulis | Kuat, tetapi simpan bukti, tanggal, dan nama pengirim |
 | 3 | Katalog atau arsip resmi bertanggal | Daftar program pada domain `offsec.com` | Kuat untuk status keberadaan, bukan detail butir ujian |
 | 4 | Penyelenggara pelatihan berizin atau mitra resmi | Kontrak kursus, surat penawaran, syarat pendaftaran lokal | Berguna untuk prosedur lokal; wajib dicek silang ke tingkat 1–3 |
@@ -60,7 +60,7 @@ Perhatikan pula perbedaan antara *dapat ditemukan* dan *dapat diverifikasi*. Mes
 
 ## Menemukan halaman sertifikasi dan *exam guide* terkini
 
-Mulailah dari [PEN-200](https://offsec.com/courses/pen-200/) pada domain resmi `offsec.com`. Halaman kursus dan halaman sertifikasi adalah dua hal yang berbeda: yang pertama menjelaskan apa yang diajarkan, yang kedua menjelaskan kredensial apa yang diperoleh. Dari halaman kursus, cari tautan ke informasi sertifikasi, *exam guide*, dan FAQ. Subdomain resmi masih merupakan bagian dari penerbit; situs yang hanya *mirip* namanya tidak boleh Anda perlakukan sebagai penerbit.
+Mulailah dari [OSCP](https://www.offsec.com/) pada domain resmi `offsec.com`. Halaman kursus dan halaman sertifikasi adalah dua hal yang berbeda: yang pertama menjelaskan apa yang diajarkan, yang kedua menjelaskan kredensial apa yang diperoleh. Dari halaman kursus, cari tautan ke informasi sertifikasi, *exam guide*, dan FAQ. Subdomain resmi masih merupakan bagian dari penerbit; situs yang hanya *mirip* namanya tidak boleh Anda perlakukan sebagai penerbit.
 
 Alur mencarinya sederhana tetapi harus disiplin:
 
@@ -73,7 +73,7 @@ Alur mencarinya sederhana tetapi harus disiplin:
 7. Ulangi pencarian menjelang keputusan penting. Satu kali gagal menemukan bukanlah kepastian.
 8. Bedakan fungsi dokumen: katalog menjawab *"apakah program ini tercantum saat ini?"*, *exam guide* menjawab *"bagaimana ujiannya diselenggarakan?"*. Mengharapkan jawaban format dari katalog seperti menanyakan jam ke peta kota—peta tetap berguna, tetapi bukan untuk itu.
 
-Pada **27 Nov 2026** halaman [PEN-200](https://offsec.com/courses/pen-200/) menampilkan dua label, OSCP dan OSCP+. Jangan mengubah pengamatan itu menjadi pernyataan permanen tentang status, masa berlaku, atau jalur pembaruan keduanya. Apa pun yang Anda baca tentang hal itu—di halaman resmi maupun di tempat lain—adalah informasi yang perlu dicek ulang pada tanggal Anda mengambil keputusan.
+Pada **27 Nov 2026** halaman [OSCP](https://www.offsec.com/) menampilkan dua label, OSCP dan OSCP+. Jangan mengubah pengamatan itu menjadi pernyataan permanen tentang status, masa berlaku, atau jalur pembaruan keduanya. Apa pun yang Anda baca tentang hal itu—di halaman resmi maupun di tempat lain—adalah informasi yang perlu dicek ulang pada tanggal Anda mengambil keputusan.
 
 Bila Anda menemukan halaman yang bertuliskan "versi terbaru" tanpa tanggal dan tanpa nomor, itu bukan versi. Itu adalah kata sifat. Perlakukan sebagai klaim tingkat rendah sampai ada penegasan tertulis yang bertanggal.
 
@@ -197,7 +197,7 @@ Tabel berikut memakai penanda `[N]` untuk menunjukkan bahwa angka itu **tidak ka
 | "Nilai lulus `[N]`%" | Video singkat | Persiapan | Rendah | Jangan kutip, jangan ajarkan ke kelompok |
 | "Biayanya `[N]`" | Brosur penyelenggara | Mitra/pemasaran | Rendah | Minta penawaran tertulis; cek ke halaman resmi |
 | "Aturan ulang `[N]` hari berlaku umum" | Blog lama | Persiapan | Rendah | ESCALATE; minta kebijakan tertulis terkini |
-| "Halaman PEN-200 menampilkan label OSCP dan OSCP+ pada 27 Nov 2026" | [PEN-200](https://offsec.com/courses/pen-200/) | Penerbit | Tinggi *pada tanggal itu* | Catat tanggal; jadwalkan pengecekan ulang |
+| "Halaman resmi OffSec menampilkan label OSCP dan OSCP+ pada 27 Nov 2026" | [OSCP](https://www.offsec.com/) | Penerbit | Tinggi *pada tanggal itu* | Catat tanggal; jadwalkan pengecekan ulang |
 | "*Exam guide* resmi memuat domain tertentu" | Dokumen penerbit bertanggal | Penerbit | Tinggi | Pakai untuk menyusun cakupan belajar |
 | "Pengawasan daring wajib" | FAQ di domain penerbit, bertanggal | Penerbit | Tinggi bila bertanggal | Simpan kutipan dan URL |
 | "Kursus kami menjamin kelulusan" | Brosur penyelenggara | Pemasaran | Klaim pemasaran | Abaikan sebagai bukti format |
@@ -216,7 +216,7 @@ Log verifikasi adalah catatan kecil yang menjawab: *apa yang Anda ketahui, dari 
 | Tanggal | Pertanyaan | Sumber & URL | Kutipan ringkas | Kelas | Keyakinan | Tindakan | Tinjau ulang |
 |---|---|---|---|---|---|---|---|
 | `[tanggal]` | `[apa yang ingin dipastikan]` | `[URL atau jenis dokumen]` | `[kutipan pendek]` | `[penerbit/resmi/mitra/persiapan/pemasaran]` | `[tinggi/sedang/rendah]` | `[pakai/stop/escalate]` | `[tanggal berikutnya]` |
-| 2026-11-27 | Apakah halaman PEN-200 menampilkan label OSCP dan OSCP+? | [PEN-200](https://offsec.com/courses/pen-200/) | `[isi sebenarnya yang Anda lihat]` | penerbit | tinggi *pada tanggal ini* | catat; jadwalkan cek ulang | 2027-02-27 |
+| 2026-11-27 | Apakah halaman resmi OffSec menampilkan label OSCP dan OSCP+? | [OSCP](https://www.offsec.com/) | `[isi sebenarnya yang Anda lihat]` | penerbit | tinggi *pada tanggal ini* | catat; jadwalkan cek ulang | 2027-02-27 |
 | 2026-11-27 | Apakah *exam guide* bertanggal tersedia di domain resmi? | pencarian dari halaman resmi | `[isi sebenarnya yang Anda lihat]` | penerbit | `[isi sesuai bukti]` | ESCALATE jika tidak ada | 2027-02-27 |
 
 Baris kedua dan ketiga adalah **contoh isian fiktif**: tanggalnya nyata sebagai tanggal pemeriksaan kami, tetapi kutipan sengaja dibiarkan sebagai placeholder supaya Anda tidak mengira kami mengutip kalimat resmi. Isi sendiri berdasarkan apa yang benar-benar Anda lihat.
@@ -239,7 +239,7 @@ Dimas sedang menyusun rencana belajar. Ia menemukan pesan yang menyebut durasi, 
 
 **Batasan.** Ia tidak punya akses ke *exam guide* resmi, pesan itu tidak mencantumkan tanggal pembaruan, dan ia tidak ingin membeli apa pun sebelum yakin.
 
-**Keputusan.** Dimas mengklasifikasikan semua angka sebagai rendah kepercayaannya, menuliskan `durasi/mesin/nilai = tidak diketahui` di catatannya, lalu membuka [PEN-200](https://offsec.com/courses/pen-200/) dan mencari *exam guide* serta FAQ dari domain resmi. Ia mencatat pengamatannya pada 27 Nov 2026, tidak menemukan angka-angka itu dikonfirmasi, dan mengirim pertanyaan tertulis—bukan mengisi kekosongan dengan tebakan.
+**Keputusan.** Dimas mengklasifikasikan semua angka sebagai rendah kepercayaannya, menuliskan `durasi/mesin/nilai = tidak diketahui` di catatannya, lalu membuka [OSCP](https://www.offsec.com/) dan mencari *exam guide* serta FAQ dari domain resmi. Ia mencatat pengamatannya pada 27 Nov 2026, tidak menemukan angka-angka itu dikonfirmasi, dan mengirim pertanyaan tertulis—bukan mengisi kekosongan dengan tebakan.
 
 **Yang diajarkan.** Presisi bukan akurasi. Angka yang rapi dari sumber yang lemah tetap angka yang lemah; mengakui "tidak diketahui" adalah hasil yang sah, bukan kegagalan.
 
@@ -249,7 +249,7 @@ Sari membandingkan dua penyelenggara. Penyelenggara A mengatakan programnya mema
 
 **Batasan.** Penawaran A tidak dapat dikembalikan setelah dibayar. Klaim "terbaru" tidak disertai tanggal maupun nama dokumen. Sari belum sempat membuka halaman penerbit.
 
-**Keputusan.** Sari meminta kedua penyelenggara mengirim kebijakan tertulis: URL halaman penerbit yang dijadikan rujukan, tanggal dokumen, dan rincian apa yang termasuk dalam harga. Ia mencocokkan jawaban itu dengan [PEN-200](https://offsec.com/courses/pen-200/) pada 27 Nov 2026, memasukkannya ke log, lalu memilih akses lab dari penyelenggara B sambil menunda keputusan bundel sertifikasi sampai ada penegasan tertulis dari sumber tingkat 1 atau 2.
+**Keputusan.** Sari meminta kedua penyelenggara mengirim kebijakan tertulis: URL halaman penerbit yang dijadikan rujukan, tanggal dokumen, dan rincian apa yang termasuk dalam harga. Ia mencocokkan jawaban itu dengan [OSCP](https://www.offsec.com/) pada 27 Nov 2026, memasukkannya ke log, lalu memilih akses lab dari penyelenggara B sambil menunda keputusan bundel sertifikasi sampai ada penegasan tertulis dari sumber tingkat 1 atau 2.
 
 **Yang diajarkan.** Percakapan penjualan bukan sumber; klaim vendor adalah pemasaran. Jawaban yang tertulis, bertanggal, dan bisa dibandingkan adalah sumber. Desakan waktu bukan alasan untuk menurunkan standar verifikasi—justru sebaliknya.
 
@@ -294,7 +294,7 @@ Jawab dengan suara keras sebelum membuka kunci. Latihan ini melatih keputusan, b
 
 **1.** Sebuah blog menyebut nilai lulus `[N]`%. Apa label kepercayaan dan tindakan Anda?
 **2.** Situs persiapan menampilkan penghitung waktu hingga "ujian berikutnya". Apakah itu bukti jadwal resmi?
-**3.** Anda membuka [PEN-200](https://offsec.com/courses/pen-200/) pada 27 Nov 2026 dan melihat label OSCP serta OSCP+. Kalimat apa yang boleh Anda tulis?
+**3.** Anda membuka [OSCP](https://www.offsec.com/) pada 27 Nov 2026 dan melihat label OSCP serta OSCP+. Kalimat apa yang boleh Anda tulis?
 **4.** Seorang mitra mengatakan "ini format terbaru" tanpa tanggal. Apa yang Anda minta berikutnya?
 
 <details>
@@ -302,7 +302,7 @@ Jawab dengan suara keras sebelum membuka kunci. Latihan ini melatih keputusan, b
 
 **1.** Rendah; STOP. Jangan menuliskan angka itu di catatan belajar atau mewariskannya ke orang lain.
 **2.** Bukan. Itu adalah klaim pemasaran atau hipotesis; jadwal hanya dianggap terverifikasi bila berasal dari halaman penerbit atau konfirmasi tertulis bertanggal.
-**3.** "Pada 27 Nov 2026 halaman PEN-200 yang saya periksa menampilkan label OSCP dan OSCP+." Itu pengamatan bertanggal, bukan pernyataan permanen tentang status atau kewajiban.
+**3.** "Pada 27 Nov 2026 halaman resmi OffSec yang saya periksa menampilkan label OSCP dan OSCP+." Itu pengamatan bertanggal, bukan pernyataan permanen tentang status atau kewajiban.
 **4.** Mintalah URL *exam guide* atau FAQ resmi, penanda versi bila ada, tanggal dokumen, dan jawaban tertulis yang dapat Anda simpan.
 
 </details>
@@ -458,7 +458,7 @@ Tinjau ulang:           [YYYY-MM-DD]
 
 ## Referensi dan verifikasi
 
-- [PEN-200](https://offsec.com/courses/pen-200/) — halaman kursus OffSec yang dicek pada **27 Nov 2026**; mulai dari sini untuk menemukan tautan ke informasi sertifikasi dan *exam guide*. Verifikasi ulang sebelum mengambil keputusan apa pun.
+- [OSCP](https://www.offsec.com/) — halaman kursus OffSec yang dicek pada **27 Nov 2026**; mulai dari sini untuk menemukan tautan ke informasi sertifikasi dan *exam guide*. Verifikasi ulang sebelum mengambil keputusan apa pun.
 - *Exam guide* dan FAQ resmi di domain `offsec.com` — rujukan utama untuk cakupan, domain, tujuan, syarat, dan penyelenggaraan ujian. Cari dari halaman di atas; periksa penanda versi dan tanggal setiap kali Anda mengutip.
 - Komunikasi tertulis resmi dari penerbit, misalnya balasan *support* atau portal kandidat — kuat bila disimpan lengkap dengan tanggal dan nama pengirim.
 - Persyaratan tertulis dari tempat kerja, kontrak, atau klien — mengalahkan blog mana pun ketika yang diputuskan adalah kebutuhan dokumen, bukan status program.
@@ -479,37 +479,6 @@ Tautan pendamping pada situs publik:
 - [Rencana Belajar Praktis](https://siedysoes.github.io/csix-oscp/#/id/exam/study-plan)
 - [Biaya, Masa Berlaku & CPD](https://siedysoes.github.io/csix-oscp/#/id/exam/cost-validity)
 - [Lingkup, Otorisasi & Etika](https://siedysoes.github.io/csix-oscp/#/id/fundamentals/scope-and-ethics)
-
-## Pemetaan ke tujuan resmi PEN-200
-
-Ini **peta baca**, bukan salinan silabus. Kolom kiri mengikuti topik pada
-halaman PEN-200 OffSec yang dicek **27 Nov 2026**; kata-katanya dapat berubah.
-Kolom tengah menunjuk artikel CSIX untuk area tersebut. Kolom kanan menegaskan
-apa yang sengaja tidak kami sajikan.
-
-| Topik resmi PEN-200 (27 Nov 2026) | Artikel CSIX | Yang dibahas | Yang tidak disajikan |
-|---|---|---|---|
-| Pengantar keamanan dan strategi belajar | [Apa Itu OSCP](../fundamentals/what-is-oscp.md), [Rencana Belajar Praktis](study-plan.md) | Kecocokan, prasyarat, perencanaan | Urutan modul resmi |
-| Enumerasi, pengumpulan informasi, pemindaian kerentanan | [Peta Metodologi: Dari Lingkup ke Laporan](../fundamentals/methodology-map.md), [Lingkup, Otorisasi & Etika](../fundamentals/scope-and-ethics.md) | Lingkup, bukti, gerbang, STOP | Perintah pemindaian, pengaturan alat |
-| Enkripsi dan kriptografi | [Domain Inti: Linux, AD, Web, Binary](core-domains.md) | Peran kripto pada bukti dan kepercayaan | Latihan algoritma atau prosedur pemecahan kunci |
-| Web/client-side, password, dan penyebutan evasion di halaman | [Domain Inti: Linux, AD, Web, Binary](core-domains.md), [Lab, CTF & Cyber Range](labs-and-ranges.md) | Konsep, pertanyaan bukti, catatan pertahanan | Artefak ofensif, langkah injeksi, resep evasion |
-| Eskalasi hak, lateral movement, pivoting/tunnelling | [Domain Inti: Linux, AD, Web, Binary](core-domains.md), [Lingkup, Otorisasi & Etika](../fundamentals/scope-and-ethics.md) | Batas akses dan dokumentasinya | Resep eskalasi atau langkah pivoting |
-| Active Directory dan autentikasi | [Domain Inti: Linux, AD, Web, Binary](core-domains.md) | Konsep trust, identitas, bukti | Rantai serangan AD |
-| Infrastruktur AWS | [Domain Inti: Linux, AD, Web, Binary](core-domains.md), [Lab, CTF & Cyber Range](labs-and-ranges.md) | Tanggung jawab bersama, kebersihan lab cloud | Skrip enumerasi cloud |
-| Alat dan perintah yang disebut halaman | [Format Ujian & Domain OSCP](exam-format.md), [Lab, CTF & Cyber Range](labs-and-ranges.md) | Verifikasi klaim, sesi lab aman | Sintaks perintah atau penggunaan bersenjata |
-| Bukti kerja dan lab langsung | [Penulisan Laporan & Bukti](report-and-evidence.md), [Membangun Portofolio yang Aman](../career/safe-portfolio.md) | Kualitas bukti dan pengungkapan | Mekanisme pengiriman ujian sebagai fakta |
-
-**Rute baca.** [Apa Itu OSCP](../fundamentals/what-is-oscp.md) → [OSCP vs CEH, CPENT & OSCP+](../fundamentals/oscp-vs-others.md) → [Lingkup, Otorisasi & Etika](../fundamentals/scope-and-ethics.md) → [Peta Metodologi: Dari Lingkup ke Laporan](../fundamentals/methodology-map.md) → [Format Ujian & Domain OSCP](exam-format.md) → [Lab, CTF & Cyber Range](labs-and-ranges.md) → [Domain Inti: Linux, AD, Web, Binary](core-domains.md) → [Penulisan Laporan & Bukti](report-and-evidence.md) → [Rencana Belajar Praktis](study-plan.md) → [Biaya, Masa Berlaku & CPD](cost-validity.md), lalu pilih [Karier Setelah OSCP](../career/oscp-careers.md), [Membangun Portofolio yang Aman](../career/safe-portfolio.md), atau [Sertifikasi & Skill Berikutnya](../career/next-steps.md). Setiap panah adalah gerbang: jelaskan daftar keputusan artikel sebelumnya sebelum lanjut.
-
-**Log verifikasi pemetaan ini.**
-
-| Tanggal | Sumber resmi | Pengamatan | Keyakinan | Tinjau ulang |
-|---|---|---|---|---|
-| 27 Nov 2026 | [Halaman PEN-200](https://www.offsec.com/courses/pen-200/) | Halaman memuat area topik di atas dan merek OSCP/OSCP+ | Tinggi untuk pengamatan bertanggal, bukan kebijakan | Sebelum daftar atau pesan ujian |
-
-Pemetaan ini **tidak resmi**: bukan silabus, bukan izin pengujian, bukan
-pengganti kursus. Saat halaman resmi menyebut teknik ofensif, kami menjelaskan
-idenya, jejak buktinya, dan pelajaran pertahanannya — bukan prosedurnya.
 
 ## Lihat juga
 

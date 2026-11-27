@@ -1,8 +1,8 @@
 # Apa Itu OSCP
 
-> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, PEN-200, OffSec, Kali, dan nama kredensial atau produk lainnya adalah merek dagang pemiliknya. CSIX OSCP tidak berafiliasi dengan OffSec, tidak memuat materi kursus resmi, bocoran soal, lab salinan, atau pengganti materi berbayar. Setiap aktivitas yang dibahas di sini mengandaikan laboratorium milik sendiri atau sistem dalam **izin tertulis eksplisit**. Fokus artikel ini adalah **makna, proses, pertimbangan, bukti, dan pertahanan** — bukan perintah, payload, langkah eksploitasi, resep eskalasi hak, teknik penghindaran deteksi, prosedur pivoting, atau weaponisasi. Artikel ini edukatif dan **bukan nasihat hukum, keuangan, pajak, maupun regulasi**.
+> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, OffSec, Kali, dan nama kredensial atau produk lainnya adalah merek dagang pemiliknya. CSIX OSCP tidak berafiliasi dengan OffSec, tidak memuat materi kursus resmi, bocoran soal, lab salinan, atau pengganti materi berbayar. Setiap aktivitas yang dibahas di sini mengandaikan laboratorium milik sendiri atau sistem dalam **izin tertulis eksplisit**. Fokus artikel ini adalah **makna, proses, pertimbangan, bukti, dan pertahanan** — bukan perintah, payload, langkah eksploitasi, resep eskalasi hak, teknik penghindaran deteksi, prosedur pivoting, atau weaponisasi. Artikel ini edukatif dan **bukan nasihat hukum, keuangan, pajak, maupun regulasi**.
 
-> **Catatan merek, dicek 27 Nov 2026.** Halaman [PEN-200 di offsec.com](https://www.offsec.com/courses/pen-200/) saat ditinjau menampilkan **OSCP** dan **OSCP+** bersamaan, dengan penjelasan bahwa keduanya berbeda dalam status keberlakuan dan jalur pembaruan. Itu **pengamatan bertanggal**, bukan janji permanen situs ini. Saya sengaja tidak menyalin angka durasi, jumlah soal, nilai lulus, harga, aturan ulang, angka CPE, bobot domain, maupun syarat pembaruan: semuanya berubah. **Verifikasi langsung di halaman resmi** pada hari Anda mengambil keputusan. Statistik, kutipan peserta, dan cerita sukses di halaman vendor adalah **klaim pemasaran**, bukan jaminan.
+> **Catatan merek, dicek 27 Nov 2026.** Halaman [OSCP di offsec.com](https://www.offsec.com/) saat ditinjau menampilkan **OSCP** dan **OSCP+** bersamaan, dengan penjelasan bahwa keduanya berbeda dalam status keberlakuan dan jalur pembaruan. Itu **pengamatan bertanggal**, bukan janji permanen situs ini. Saya sengaja tidak menyalin angka durasi, jumlah soal, nilai lulus, harga, aturan ulang, angka CPE, bobot domain, maupun syarat pembaruan: semuanya berubah. **Verifikasi langsung di halaman resmi** pada hari Anda mengambil keputusan. Statistik, kutipan peserta, dan cerita sukses di halaman vendor adalah **klaim pemasaran**, bukan jaminan.
 
 ---
 
@@ -31,13 +31,46 @@ Ketiganya butuh jawaban berbeda. Jawaban teknis tanpa konteks menjadi daftar top
 
 **Kredensial** berarti penanda dari pihak ketiga setelah suatu penilaian. Ia bukan izin menyentuh sistem orang lain, bukan pengganti perjanjian tertulis, dan bukan stempel kompetensi menyeluruh. Penilaian apa pun adalah **sampel**: sejumlah kondisi, batas, dan keputusan yang diamati pada waktu tertentu. Nilainya terletak pada apa yang berhasil diamati, bukan pada klaim bahwa tak ada lagi yang perlu dipelajari. Memahami batas sampel inilah yang membedakan pemegang kredensial yang dewasa dengan yang berbahaya bagi timnya sendiri.
 
-Perlu dibedakan pula **pelatihan** dari **sertifikasi**. Pelatihan adalah proses belajar; sertifikasi adalah penilaian yang menghasilkan penanda. Pada halaman resmi yang dicek, PEN-200 disebut sebagai kursus praktis yang mempersiapkan peserta menuju penilaian OSCP+, sementara OSCP dan OSCP+ adalah penanda yang diperoleh setelah penilaian. Orang sering berkata "saya OSCP" padahal maksudnya "saya sedang mengikuti kursusnya". Bedakan sejak awal agar rencana tidak melompat ke penilaian sebelum latihan selesai.
+Perlu dibedakan pula **pelatihan** dari **sertifikasi**. Pelatihan adalah proses belajar; sertifikasi adalah penilaian yang menghasilkan penanda. Pada halaman resmi yang dicek, pelatihan praktis disebut sebagai jalur menuju penilaian OSCP+, sementara OSCP dan OSCP+ adalah penanda yang diperoleh setelah penilaian. Orang sering berkata "saya OSCP" padahal maksudnya "saya sedang mengikuti kursusnya". Bedakan sejak awal agar rencana tidak melompat ke penilaian sebelum latihan selesai.
+
+## Apa yang benar-benar Anda pelajari untuk OSCP
+
+Pencari informasi biasanya tidak ingin ringkasan merek; mereka ingin tahu dari apa
+pekerjaan ini terdiri. Jawaban yang jujur adalah **pertanyaan teknis yang mampu Anda
+jawab** dan **artefak yang mampu Anda tunjukkan**, bukan daftar nama alat. Setiap area
+di bawah dirumuskan sebagai konsep → bukti → pelajaran pertahanan. Mekaniknya ada di
+pelatihan resmi dan lab milik sendiri; situs ini tetap pada pertimbangan di sekitarnya.
+
+| Area belajar | Ide teknis yang perlu dipahami | Artefak yang menunjukkan pemahaman | Pelajaran pertahanan |
+|---|---|---|---|
+| Lingkup dan aturan | Inventaris aset, segmen yang diizinkan, pengecualian, izin tertulis, gerbang STOP dan ESCALATE | Catatan lingkup bertanggal, daftar aset bersumber, daftar pengecualian | Kepemilikan dan batas diputuskan sebelum aktivitas, bukan sesudahnya |
+| Dasar jaringan | TCP/IP, DNS, routing, peran layanan umum, segmentasi, dan bagaimana jangkauan mengubah dampak | Diagram jaringan beranotasi dan inventaris layanan | Segmentasi, egress dipantau, titik lompat terdokumentasi |
+| Pengumpulan informasi dan penilaian | Observasi layanan/versi adalah petunjuk; prasyarat dan asumsi mengubahnya menjadi hipotesis | Tabel hipotesis berlabel pengamatan, inferensi, dan keyakinan | Baseline konfigurasi dan patch membuat petunjuk lebih jelas |
+| Sistem Linux | Pengguna, grup, kepemilikan, bit izin, identitas proses, konfigurasi layanan, pengecualian kebijakan; namespace dan cgroups sebagai batas parsial | Peta identitas/izin dengan klaim bersumber | Identitas layanan sempit, delegasi ditinjau, alert baseline |
+| Windows dan Active Directory | Identitas, grup bersarang, hak terdelegasi, arah trust, usia kredensial, administrasi bertingkat | Peta delegasi bertanggal dan rantai identitas ke sumber daya | Lebih sedikit akun istimewa, kredensial layanan berumur pendek, log terlindungi |
+| Aplikasi web | Tempat input browser masuk ke keputusan server; autentikasi, otorisasi, dan sesi adalah kontrol terpisah | Skema alur data dan inventaris kontrol | Validasi di server, encoding kontekstual, otorisasi per peran |
+| Kata sandi dan kriptografi | Kebijakan kata sandi, salt dan hash, MFA, penggunaan ulang kredensial, serta blast radius satu rahasia | Catatan siklus kredensial dan tinjauan kebijakan sandi | Kredensial unik, MFA, rahasia berumur pendek |
+| Dasar biner dan memori | Build tepat, hash, metadata toolchain, mitigasi seperti ASLR/DEP, dan telemetri crash sebagai bukti | Catatan hash artefak, versi, dan log inferensi berlabel | Toolchain mutakhir, SBOM, pelacakan advisori, telemetri per rilis |
+| Cloud dan jangkauan | Tanggung jawab bersama, batas identitas, peran sempit, segmen disetujui di lab cloud | Matriks tanggung jawab dan catatan pembongkaran lab | Kepemilikan eksplisit, peran sempit, aksi administratif tercatat |
+| Bukti dan pelaporan | Waktu, sumber, keyakinan klaim, keterbatasan, dan templat temuan yang bisa ditinjau | Log bukti plus laporan yang lolos QA | Laporan menjadi masukan perbaikan, bukan cerita |
+
+```
+lingkup -> amati -> hipotesis -> cek di lab sendiri -> catat -> laporkan
+   ^         ^          ^              ^            ^         |
+   +---- gerbang STOP / ESCALATE berlaku di setiap panah -----+
+```
+
+Jika Anda bisa mengisi kolom ketiga tanpa daftar perintah, Anda telah menguasai
+bagian OSCP yang paling bisa dipindahkan. Detail konsep tiap baris ada di
+[Domain Inti: Linux, AD, Web, Binary](../exam/core-domains.md); latihan aman di
+[Lab, CTF & Cyber Range](../exam/labs-and-ranges.md); standar tulisan di
+[Penulisan Laporan & Bukti](../exam/report-and-evidence.md).
 
 ---
 
 ## OSCP dan OSCP+: apa yang terlihat di halaman resmi
 
-Pada halaman PEN-200 yang dicek **27 Nov 2026**, OffSec menampilkan **OSCP** dan **OSCP+**, dikaitkan dengan penilaian praktis berbasis laboratorium. Halaman itu menjelaskan perbedaan keduanya pada status keberlakuan dan jalur pembaruan. Pada pengamatan tersebut OSCP disebut sebagai penanda tanpa tanggal kedaluwarsa, OSCP+ sebagai penanda berjangka yang dapat dipertahankan lewat jalur tertentu. Saya tidak mereproduksi angka atau syaratnya: **buka halamannya sendiri dan baca versi hari ini**.
+Pada halaman resmi OffSec yang dicek **27 Nov 2026**, OffSec menampilkan **OSCP** dan **OSCP+**, dikaitkan dengan penilaian praktis berbasis laboratorium. Halaman itu menjelaskan perbedaan keduanya pada status keberlakuan dan jalur pembaruan. Pada pengamatan tersebut OSCP disebut sebagai penanda tanpa tanggal kedaluwarsa, OSCP+ sebagai penanda berjangka yang dapat dipertahankan lewat jalur tertentu. Saya tidak mereproduksi angka atau syaratnya: **buka halamannya sendiri dan baca versi hari ini**.
 
 Halaman itu menyebut topik seperti pengumpulan informasi, keamanan aplikasi web, administrasi Windows dan Linux, Active Directory, serta cloud dasar. Penyebutan topik bukan prosedur; artikel ini tidak menjelaskan *bagaimana* melakukan salah satunya. Yang kami bahas bukan resep, melainkan pertanyaan bukti: "pengamatan apa yang membuat hipotesi ini layak dipercaya?" dan "kontrol apa yang seharusnya menghentikan dampaknya?" Untuk konsep domain tanpa langkah teknis, lihat [Domain Inti: Linux, AD, Web, Binary](../exam/core-domains.md).
 
@@ -472,7 +505,7 @@ Kondisi berhenti:  [...............................................]
 
 Sumber dicantumkan dengan tanggal pengamatan atau pengingat untuk memeriksa versi terkini. Ini **arah pengecekan**, bukan pengganti pembacaan langsung.
 
-- **OffSec, halaman PEN-200** — [https://www.offsec.com/courses/pen-200/](https://www.offsec.com/courses/pen-200/). **Dicek 27 Nov 2026.** Menampilkan OSCP dan OSCP+, penilaian praktis, topik kursus, dan anjuran latar belakang tanpa prasyarat formal. Halaman memuat angka operasional dan ketentuan yang sengaja tidak kami reproduksi; verifikasi sendiri durasi, jumlah soal, nilai lulus, harga, aturan ulang, masa berlaku, angka CPE, dan bobot domain. Pernyataan, kutipan, dan angka promosi adalah **klaim pemasaran**.
+- **OffSec, halaman sertifikasi resmi** — [https://www.offsec.com/](https://www.offsec.com/). **Dicek 27 Nov 2026.** Menampilkan OSCP dan OSCP+, penilaian praktis, topik kursus, dan anjuran latar belakang tanpa prasyarat formal. Halaman memuat angka operasional dan ketentuan yang sengaja tidak kami reproduksi; verifikasi sendiri durasi, jumlah soal, nilai lulus, harga, aturan ulang, masa berlaku, angka CPE, dan bobot domain. Pernyataan, kutipan, dan angka promosi adalah **klaim pemasaran**.
 - **OffSec Help Center** — [https://help.offsec.com/hc/en-us/](https://help.offsec.com/hc/en-us/). Dokumentasi pendukung dan pembaruan kebijakan. Cek tanggal artikel bantuan yang dibuka.
 - **NIST SP 800-115**, *Technical Guide to Information Security Testing and Assessment* — rujukan metodologi umum. Periksa revisi atau dokumen penerus sebelum mengutip sebagai kewajiban.
 - **PTES** (*Penetration Testing Execution Standard*) — kerangka berfase dari lingkup ke pelaporan. Susunan yang dipublikasikan dapat berubah.

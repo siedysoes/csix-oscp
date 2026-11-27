@@ -1,6 +1,6 @@
 # Core Domains: Linux, AD, Web, Binary
 
-> **Independent, unofficial study resource.** OSCP, OSCP+, PEN-200, OffSec,
+> **Independent, unofficial study resource.** OSCP, OSCP+, OffSec,
 > Kali, and other credential or product names are trademarks of their respective
 > owners. This site is not affiliated with, endorsed by, or operated by OffSec
 > and contains no official courseware, exam dumps, or reproduced labs. All
@@ -33,11 +33,32 @@ If you cannot do items 3, 4, and 7, you can still discuss these domains, but you
 cannot yet produce a finding that survives review. The decisive skill is not
 knowing more names; it is knowing what you are entitled to claim.
 
+## What you actually learn for OSCP
+
+Candidates want a concrete answer, not a course title: **questions you can answer
+and artefacts you can produce**. The table names each learning area, the evidence
+that shows understanding, and the defensive takeaway. It is not a procedure list.
+
+| Learning area | What you learn to recognise | Evidence of learning | Defensive takeaway |
+|---|---|---|---|
+| Reconnaissance and scope | How asset lists, boundaries, rules, and stop conditions constrain each decision | A dated scope note, an asset inventory with sources, and a list of excluded systems | Asset and ownership clarity prevents accidental testing |
+| Linux systems | How process identity, ownership, permissions, services, and policy interact; why a patched host can still be weak | A service-identity map, permission snapshots, and claims labelled observation vs inference | Least-privilege services, reviewed delegation, configuration baselines |
+| Windows and Active Directory | How identity, group nesting, delegated rights, trust direction, and credential lifetime shape effective access | A dated group/delegation map and a written chain from identity to resource | Fewer privileged accounts, tiered administration, short-lived service credentials |
+| Web applications | Where untrusted input crosses into server-side decisions; how authentication, authorisation, and session state differ | A data-flow sketch, a control inventory, and timestamped test-copy observations | Server-side validation, contextual encoding, per-role authorisation |
+| Binary and memory basics | How build metadata, mitigations, and the exact artefact affect confidence in a finding | Hashes, tool versions, build records, and a labelled inference log | Current toolchains, an SBOM, advisory tracking, crash telemetry |
+| Cloud adjacency | How shared responsibility and identity boundaries change a finding's meaning | A responsibility matrix and a safe cloud-lab teardown record | Explicit ownership, narrow roles, logged administrative actions |
+| Pivoting concepts | Why reachability changes impact, and why an authorised boundary stays formal | A network diagram with approved segments and a decision log | Segmentation, monitored egress, documented jump points |
+| Evidence and reporting | How activity becomes a reviewable claim with scope, time, source, and limits | A finding template, an evidence log, and a QA checklist | Reports become inputs to remediation, not stories |
+
+If you can complete the middle column without a command list, you have the
+transferable part of OSCP preparation. Mechanics belong in official training and
+labs you own; judgement belongs here.
+
 ---
 
 ## Why a conceptual map comes before technique
 
-OffSec's PEN-200 page was checked **27 Nov 2026** and names technical areas
+OffSec's OSCP page was checked **27 Nov 2026** and names technical areas
 spanning enumeration, web and application security, Windows and Linux authority
 boundaries, Active Directory identity, cloud adjacency, and common testing
 tools. That is a dated observation of one vendor's marketing page, not a
@@ -712,8 +733,8 @@ alternative; never infer authority from a name or address.
 These are starting points, not authority to skip verification. Check current
 titles, revision dates, and successors before using any checklist.
 
-- **OffSec PEN-200 page** —
-  [offsec.com/courses/pen-200](https://www.offsec.com/courses/pen-200/).
+- **official OffSec page** —
+  [offsec.com](https://www.offsec.com/).
   Checked **27 Nov 2026**: it names enumeration, web and application security,
   Windows and Linux authority boundaries, Active Directory, and cloud adjacency,
   and presents OSCP and OSCP+ branding. This is a dated observation of a

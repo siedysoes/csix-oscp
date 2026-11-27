@@ -1,6 +1,6 @@
 # Costs, Validity & CPD
 
-> **Independent, unofficial study resource.** OSCP, OSCP+, PEN-200, OffSec, and
+> **Independent, unofficial study resource.** OSCP, OSCP+, OffSec, and
 > Kali are trademarks of their owners. This site is not affiliated with or
 > endorsed by OffSec, offers no official courseware, exam dumps, or labs, and
 > makes no representation about current pricing, validity, or education terms.
@@ -38,7 +38,7 @@ retake entitlement, or domain weight. Where an issuer publishes a figure, open
 that page on the day you decide and record it with its source and access date.
 Do not memorise it as a permanent truth.
 
-Wording is a moving target too. When the OffSec PEN-200 page was checked on
+Wording is a moving target too. When the official OffSec page was checked on
 **27 Nov 2026**, it presented two names side by side. It described **OSCP** as a
 certification with no expiration date and **OSCP+** as a time-limited designation
 with several maintenance routes listed. It also showed bundles, an exam-only
@@ -657,7 +657,7 @@ Decision: [proceed / defer / stop]
 Links were collated on **27 Nov 2026**; that date is evidence, not a promise the
 content is unchanged. Verify current versions, regions, currencies, and terms.
 
-- **OffSec PEN-200 page** — [offsec.com/courses/pen-200/](https://www.offsec.com/courses/pen-200/):
+- **official OffSec page** — [offsec.com](https://www.offsec.com/):
   the page checked here; it presented both names with distinct status wording,
   bundles, an exam-only option, and promotions. Vendor presentation on that date.
 - **OffSec pricing** — [offsec.com/pricing/](https://www.offsec.com/pricing/):

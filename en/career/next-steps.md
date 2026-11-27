@@ -1,6 +1,6 @@
 # Next Certifications & Skills
 
-> **Independent, unofficial study resource.** OSCP, OSCP+, PEN-200, OSEP,
+> **Independent, unofficial study resource.** OSCP, OSCP+, OSEP,
 > OSWA, OSWE, OSED, OSEE, OffSec, Kali, CISSP, CISM, CEH, CPENT, eWPT and other
 > credential or product names are trademarks of their respective owners. This
 > site is not affiliated with, endorsed by, or connected to any credential
@@ -10,8 +10,8 @@
 > judgment** — it contains no commands, payloads, exploit steps, privilege
 > escalation, evasion, pivoting procedures, or weaponization.
 >
-> **Catalogue observation checked 27 Nov 2026:** OffSec's PEN-200 page and
-> courses catalogue listed the names below; the PEN-200 page also distinguished
+> **Catalogue observation checked 27 Nov 2026:** OffSec's OSCP page and
+> courses catalogue listed the names below; the OSCP page also distinguished
 > OSCP from OSCP+ and mentioned renewal paths. Names and policies change. Do
 > not rely on remembered exam formats, prices, validity terms, CPE figures, or
 > domain weights: verify on the issuer's page before spending money. Vendor
@@ -97,7 +97,7 @@ signal families cautiously; requirements and policies need issuer verification.
 
 | Credential family | Evidence of | **Not** evidence of | Verification note |
 |---|---|---|---|
-| OSCP / OSCP+, PEN-200 | Hands-on lab practice, persistence, baseline offensive reasoning | Authority to test real systems; consulting competence; skill years later | The page checked 27 Nov 2026 distinguishes the designations; verify current rules |
+| OSCP / OSCP+ | Hands-on lab practice, persistence, baseline offensive reasoning | Authority to test real systems; consulting competence; skill years later | The page checked 27 Nov 2026 distinguishes the designations; verify current rules |
 | OSEP | Advanced assessment scenarios in bounded environments | Permission against production; reporting skill | Read the current course page; ignore forum formats |
 | OSWA / OSWE | Web depth in an issuer-defined lab | Secure coding; running an appsec programme | Confirm current names and levels |
 | OSED / OSEE | Advanced software-level weakness concepts | Weaponization; legal authority; operational readiness | Concept level only; verify prerequisites |
@@ -188,7 +188,7 @@ and hope it creates evidence retrospectively.
 
 ## 5. OffSec follow-on tracks: read the catalogue, not a forum
 
-These names appeared on the PEN-200 page and catalogue checked **27 Nov 2026**.
+These names appeared on the official pages and catalogue checked **27 Nov 2026**.
 This is a dated observation, not a promise that structure or policies are
 unchanged.
 
@@ -665,7 +665,7 @@ Recheck every source before relying on it. This article deliberately avoids
 stating exam formats, prices, pass marks, validity terms, CPE figures, or domain
 weights as fact.
 
-- **OffSec PEN-200 / OSCP** — [offensive-security.com/pwk-oscp](https://www.offensive-security.com/pwk-oscp/). Consulted **27 Nov 2026**: listed OSCP and OSCP+, named OSEP, OSWA, OSED, OSEE and renewal paths, and carried learner quotes. Terms are dated; verify current rules.
+- **Official OSCP** — [offensive-security.com/pwk-oscp](https://www.offensive-security.com/pwk-oscp/). Consulted **27 Nov 2026**: listed OSCP and OSCP+, named OSEP, OSWA, OSED, OSEE and renewal paths, and carried learner quotes. Terms are dated; verify current rules.
 - **OffSec catalogue** — [offsec.com/courses](https://www.offsec.com/courses/). Consulted **27 Nov 2026**: listed OSEP, OSWA, OSWE, OSED, OSEE, OSDA, OSTH, OSIR. Names and codes are observations, not availability guarantees.
 - **ISC2 (CISSP)** — [isc2.org](https://www.isc2.org/Certifications/CISSP). Verify requirements and policies directly.
 - **ISACA (CISM)** — [isaca.org](https://www.isaca.org/credentials/cism). Verify eligibility and renewal with the issuer.

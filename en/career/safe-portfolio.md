@@ -1,6 +1,6 @@
 # Building a Safe Portfolio
 
-> **Independent, unofficial study resource.** OSCP, OSCP+, PEN-200, OffSec,
+> **Independent, unofficial study resource.** OSCP, OSCP+, OffSec,
 > Kali, and other credential or product names are trademarks of their owners.
 > This site is not affiliated with or endorsed by them and contains no official
 > courseware, exam dumps, reproduced labs, or copyrighted material. Every
@@ -66,7 +66,7 @@ control lesson; **you** want a record that survives memory decay. A minimal
 portfolio has three items: a bounded lab write-up, a methodology or control map,
 and a self-assessment containing a correction made after review.
 
-Be precise about credentials. The OffSec PEN-200 page was checked on **27 Nov
+Be precise about credentials. The official OffSec page was checked on **27 Nov
 2026** and presents **OSCP** and **OSCP+**; treat that as dated. Do not assert
 duration, question count, pass marks, prices, retake rules, validity, credit
 figures, or domain weights without a dated official citation; prefer "verify on
@@ -662,7 +662,7 @@ material is withheld by design and that the decision is recorded.
 
 ## References and verification
 
-- **OffSec PEN-200 page** — checked **27 Nov 2026**; presents OSCP and OSCP+.
+- **official OffSec page** — checked **27 Nov 2026**; presents OSCP and OSCP+.
   Verify duration, format, validity, renewal, prices, and domains on the official
   page. None are stated here as fact.
 - **NIST SP 800-115, *Technical Guide to Information Security Testing and

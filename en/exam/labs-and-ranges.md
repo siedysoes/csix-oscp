@@ -1,6 +1,6 @@
 # Labs, CTFs & Cyber Ranges
 
-> **Independent, unofficial study resource.** CSIX OSCP is not affiliated with or endorsed by OffSec. OSCP, OSCP+, PEN-200, Kali, and other credential or product names are trademarks of their respective owners. This article contains no official courseware, exam dumps, or reproduced labs. **Authorized testing only:** everything here assumes systems you own or an environment covered by explicit written permission. The focus is process, judgment, evidence, and defense — no commands, payloads, exploit steps, privilege-escalation recipes, evasion, pivoting procedures, or weaponization. Vendor descriptions are claims, not guarantees. This is education, not legal, financial, or regulatory advice.
+> **Independent, unofficial study resource.** CSIX OSCP is not affiliated with or endorsed by OffSec. OSCP, OSCP+, Kali, and other credential or product names are trademarks of their respective owners. This article contains no official courseware, exam dumps, or reproduced labs. **Authorized testing only:** everything here assumes systems you own or an environment covered by explicit written permission. The focus is process, judgment, evidence, and defense — no commands, payloads, exploit steps, privilege-escalation recipes, evasion, pivoting procedures, or weaponization. Vendor descriptions are claims, not guarantees. This is education, not legal, financial, or regulatory advice.
 
 ## Learning objectives
 
@@ -32,7 +32,7 @@ Four definitions anchor this article:
 
 None is a real engagement. That has a client, signed rules of engagement (RoE), a test window, business impact, and consequences for crossing a boundary. A flag is a scoring artefact; a range scenario is a simulation; a lab result is a claim about *that build*. Confusing these categories leads to overclaiming in a report or, worse, activity against a system nobody authorised.
 
-The official PEN-200 page was checked on **27 Nov 2026** and presented both **OSCP** and **OSCP+** branding. Names, entitlements, lab access terms, and designation details change; verify current wording on the official page and treat this as a dated observation. See [Costs, Validity & CPD](cost-validity.md) for items to verify. No exam duration, question count, pass mark, price, retake rule, validity term, or domain weight is asserted here.
+The official OSCP page was checked on **27 Nov 2026** and presented both **OSCP** and **OSCP+** branding. Names, entitlements, lab access terms, and designation details change; verify current wording on the official page and treat this as a dated observation. See [Costs, Validity & CPD](cost-validity.md) for items to verify. No exam duration, question count, pass mark, price, retake rule, validity term, or domain weight is asserted here.
 
 ---
 
@@ -479,7 +479,7 @@ Ambiguities:       [listed as out of scope until clarified]
 
 ## References and verification
 
-- **OffSec PEN-200 / OSCP pages** — checked **27 Nov 2026** for branding and the presence of OSCP and OSCP+ terminology. Program details, lab entitlements, and designation terms change; verify current wording on the official site. No exam format detail, price, or validity claim is asserted here.
+- **Official OSCP pages** — checked **27 Nov 2026** for branding and the presence of OSCP and OSCP+ terminology. Program details, lab entitlements, and designation terms change; verify current wording on the official site. No exam format detail, price, or validity claim is asserted here.
 - **NIST SP 800-115**, *Technical Guide to Information Security Testing and Assessment* — a general methodology reference for bounded testing. Confirm its current status and any successor publication.
 - **PTES**, *Penetration Testing Execution Standard* — community engagement methodology; verify the current version before using it as a checklist.
 - **OWASP Testing Guide and ASVS** — web-focused references useful for forming hypotheses inside authorized labs; check current releases.

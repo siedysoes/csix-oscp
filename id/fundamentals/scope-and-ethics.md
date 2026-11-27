@@ -1,6 +1,6 @@
 # Lingkup, Otorisasi & Etika
 
-> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, PEN-200, OffSec, Kali, dan nama kredensial maupun produk lainnya adalah merek dagang milik pemiliknya. Situs CSIX OSCP tidak berafiliasi dengan OffSec, tidak memuat materi kursus resmi, bocoran soal, maupun reproduksi lab. Halaman kursus OffSec ditinjau **27 Nov 2026** dan menampilkan OSCP serta OSCP+; format, masa berlaku, dan kebijakan dapat berubah, jadi verifikasi di [halaman resmi](https://www.offsec.com/courses/pen-200/) sebelum mengambil keputusan. Artikel ini tidak menyatakan durasi ujian, jumlah soal, nilai lulus, harga, aturan ulang, angka CPE, atau bobot domain sebagai fakta permanen.
+> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, OffSec, Kali, dan nama kredensial maupun produk lainnya adalah merek dagang milik pemiliknya. Situs CSIX OSCP tidak berafiliasi dengan OffSec, tidak memuat materi kursus resmi, bocoran soal, maupun reproduksi lab. Halaman kursus OffSec ditinjau **27 Nov 2026** dan menampilkan OSCP serta OSCP+; format, masa berlaku, dan kebijakan dapat berubah, jadi verifikasi di [halaman resmi](https://www.offsec.com/) sebelum mengambil keputusan. Artikel ini tidak menyatakan durasi ujian, jumlah soal, nilai lulus, harga, aturan ulang, angka CPE, atau bobot domain sebagai fakta permanen.
 
 > **Batas aman.** Setiap aktivitas yang dibahas di sini mengandaikan laboratorium milik sendiri, *range* yang memang disediakan untuk latihan, atau sistem yang tercakup dalam **izin tertulis eksplisit**. Fokusnya adalah proses, pertimbangan, bukti, privasi, dan pertahanan — bukan perintah, *payload*, langkah eksploitasi, resep eskalasi hak, teknik penghindaran deteksi, prosedur pivoting, atau weaponisasi. Kredensial tidak pernah menciptakan kewenangan atas sistem orang lain. Ini edukasi, **bukan nasihat hukum**, keuangan, pajak, atau regulasi.
 
@@ -485,7 +485,7 @@ Item belum selesai:   [hipotesis + kriteria retes]
 
 ## Referensi dan verifikasi
 
-- **Halaman kursus PEN-200 di OffSec** — dipakai hanya untuk menegaskan merek OSCP dan OSCP+ serta konteks kredensial (ditinjau **27 Nov 2026**). Rincian program berubah; verifikasi di [offsec.com](https://www.offsec.com/courses/pen-200/) sebelum mengambil keputusan belajar atau pembelian. Artikel ini tidak mereproduksi materi resmi atau menyatakan angka ujian sebagai fakta.
+- **Halaman kursus OSCP di OffSec** — dipakai hanya untuk menegaskan merek OSCP dan OSCP+ serta konteks kredensial (ditinjau **27 Nov 2026**). Rincian program berubah; verifikasi di [offsec.com](https://www.offsec.com/) sebelum mengambil keputusan belajar atau pembelian. Artikel ini tidak mereproduksi materi resmi atau menyatakan angka ujian sebagai fakta.
 - **NIST SP 800-115**, *Technical Guide to Information Security Testing and Assessment* — rujukan umum untuk perencanaan dan penilaian; periksa status revisi atau dokumen penerusnya sebelum menjadikannya kewajiban.
 - **PTES** (*Penetration Testing Execution Standard*) — kerangka komunitas yang menekankan tahapan awal dan serah hasil; cek versi yang berlaku. Kerangka ini tidak menggantikan perjanjian bertanda tangan.
 - **OWASP Testing Guide dan OWASP ASVS** — rujukan berfokus pada aplikasi web; gunakan untuk menyusun pertanyaan bukti, bukan sebagai izin untuk menguji sistem orang lain.

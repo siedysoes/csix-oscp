@@ -1,6 +1,6 @@
 # OSCP vs CEH, CPENT & OSCP+
 
-> **Sumber belajar independen dan tidak resmi.** OffSec, OSCP, OSCP+, PEN-200,
+> **Sumber belajar independen dan tidak resmi.** OffSec, OSCP, OSCP+,
 > EC-Council, CEH, CPENT, Kali, dan nama kredensial atau produk lainnya adalah
 > merek dagang milik pemiliknya masing-masing. Situs ini tidak berafiliasi dengan
 > penerbit mana pun, tidak memakai materi kursus resmi, tidak menyediakan soal
@@ -26,7 +26,7 @@ Setelah membaca artikel ini Anda sebaiknya mampu:
 
 1. Memisahkan **tujuan resmi** OSCP, OSCP+, CEH, dan CPENT dari reputasi yang
    melekat padanya di pasar kerja.
-2. Menjelaskan OSCP dan OSCP+ sebagai dua label dalam satu keluarga PEN-200
+2. Menjelaskan OSCP dan OSCP+ sebagai dua label dalam satu keluarga OSCP
    tanpa mengarang format, ambang, atau ketentuan yang belum diverifikasi.
 3. Membandingkan keempat kredensial berdasarkan tujuan, audiens,
    prasyarat/anjuran, apa yang benar-benar diukur, luas versus dalam, serta
@@ -75,7 +75,7 @@ peta kosakata luas tidak berarti ia membuktikan kedalaman teknis. Tanyakan
 "bukti apa yang bisa saya tunjukkan?" sebelum "nama apa yang saya sandang?",
 dan perlakukan kredensial sebagai **sampel kompetensi**, bukan potret lengkap.
 
-Di artikel ini, **OSCP** dan **OSCP+** adalah dua label dari keluarga PEN-200
+Di artikel ini, **OSCP** dan **OSCP+** adalah dua label dari keluarga OSCP
 OffSec. **CEH** (*Certified Ethical Hacker*) adalah kredensial EC-Council yang
 dikenal sebagai peta kosakata ofensif; **CEH (Practical)** menambah penerapan
 terkurasi. **CPENT** (*Certified Penetration Testing Professional*) diposisikan
@@ -90,7 +90,7 @@ pengujian yang diotorisasi.
 Dua pengamatan di bawah **sengaja diberi tanggal**, karena halaman penerbit
 dapat berubah tanpa pemberitahuan.
 
-Pada **27 November 2026**, halaman PEN-200 OffSec yang kami cek menampilkan
+Pada **27 November 2026**, halaman resmi OffSec yang kami cek menampilkan
 **OSCP** dan **OSCP+** berdampingan. Catatan situs ini merekam perlakuan berbeda
 dalam pemeliharaan kredensial. Itu adalah **pengamatan bertanggal**, bukan
 ketentuan yang kami klaim berlaku selamanya. Buka kembali halaman itu bila Anda
@@ -109,7 +109,7 @@ mengatakan "verifikasi di halaman resmi" daripada mengulang angka dari forum.
 
 | Sumber | Fungsinya | Yang **tidak** boleh disimpulkan darinya |
 |---|---|---|
-| Halaman program PEN-200 OffSec | Menjelaskan label kredensial dan arah pelatihan terkini | Bahwa detail penilaian tidak pernah berubah |
+| Halaman program resmi OffSec | Menjelaskan label kredensial dan arah pelatihan terkini | Bahwa detail penilaian tidak pernah berubah |
 | Katalog program EC-Council | Daftar program yang saat ini dipromosikan dan dijual | Bahwa label pemasaran mencerminkan seluruh isi penilaian |
 | Situs administrasi EC-Council | Eligibilitas, proses, verifikasi, dan catatan historis | Bahwa setiap halaman lama masih menjual ujian aktif |
 | Pengalaman pemegang kredensial | Gambaran bagaimana orang mempersiapkan diri | Bahwa pengalaman satu orang berlaku umum |
@@ -127,7 +127,7 @@ gerbang administratif" tidak pernah sama dengan "tidak perlu persiapan".
 | Kredensial | Tujuan utama | Audiens khas | Prasyarat/anjuran (verifikasi) | Yang benar-benar diukur | Luas ↔ dalam | Praktis ↔ teoretis | Cara komite hiring membaca |
 |---|---|---|---|---|---|---|---|
 | **OSCP** | Ketekunan memecahkan masalah teknis di laboratorium | Praktisi yang belajar dengan melakukan | Umumnya tanpa gerbang formal, tetapi latihan mandiri besar; cek halaman resmi | Penalaran mandiri, eksplorasi terarah, dokumentasi kerja | Luas pada domain inti, dalam pada pemecahan masalah | Sangat praktis; teori penunjang keputusan | "Kemungkinan nyaman di peran teknis"; etika dan laporan diuji terpisah |
-| **OSCP+** | Menjaga sinyal praktis PEN-200 dengan perlakuan pemeliharaan berbeda dalam satu keluarga | Pengikut jalur PEN-200 terkini yang peduli status jangka panjang | Ikuti ketentuan penerbit pada tanggal pendaftaran; jangan menyalin ingatan lama | Sinyal praktis serupa ditambah kebijakan pemeliharaan kredensial | Kedalaman mirip OSCP; bedanya kebijakan, bukan "level" | Praktis dengan lapisan administratif yang diverifikasi | "Paham keluarga PEN-200 terkini"; tanyakan label di lowongan |
+| **OSCP+** | Menjaga sinyal praktis OSCP dengan perlakuan pemeliharaan berbeda dalam satu keluarga | Pengikut jalur OSCP terkini yang peduli status jangka panjang | Ikuti ketentuan penerbit pada tanggal pendaftaran; jangan menyalin ingatan lama | Sinyal praktis serupa ditambah kebijakan pemeliharaan kredensial | Kedalaman mirip OSCP; bedanya kebijakan, bukan "level" | Praktis dengan lapisan administratif yang diverifikasi | "Paham keluarga OSCP terkini"; tanyakan label di lowongan |
 | **CEH / CEH AI** | Peta luas kosakata, kategori ancaman, dan proses ofensif | Pendatang dan analis junior yang membangun kerangka berpikir | Penerbit membedakan jalur pelatihan resmi dan jalur pengalaman; cek aturan terkini | Keluasan konsep dan kesadaran proses dasar | Sangat luas, kedalaman terbatas | Lebih konseptual; varian praktis di jalur terpisah | "Pernah melihat kosakata bidang ini"; jarang cukup sendiri untuk peran teknis |
 | **CEH (Practical)** | Penerapan konsep dalam skenario terkendali penerbit | Pemegang konsep yang ingin sinyal praktis pertama | Cek eligibilitas mutakhir di situs administrasi penerbit | Penerapan dalam latihan terkurasi penerbit | Luas sedang, kedalaman menurut skenario | Praktis menurut desain, ruang lingkup dibatasi penerbit | "Bisa bekerja di latihan terkurasi"; bukan otomatis siap menghadapi klien |
 | **CPENT / CPENT AI** | Penalaran praktis lintas lingkungan dengan komponen pelaporan | Praktisi yang ingin menguji daya tahan dan adaptasi | Penerbit menyatakan tidak ada kriteria kelayakan bawaan; kesiapan tetap urusan sendiri | Adaptasi lintas zona, pemecahan masalah, pelaporan | Luas lintas lingkungan, kedalaman adaptif | Sangat praktis menurut desain, disertai kewajiban tulisan | "Pernah lolos penilaian praktis berat"; bobotnya bergantung peran |
@@ -176,7 +176,7 @@ klien, kemampuan berhenti saat batas dilanggar, atau kejelasan tulisan.
 | Kredensial | Klaim paling kuat yang bisa dipertanggungjawabkan | Yang **tidak** dibuktikan sendiri | Bukti yang menguatkan | Pertanyaan adil di wawancara |
 |---|---|---|---|---|
 | **OSCP** | Pemegang menyelesaikan penilaian praktis berbasis kinerja di lingkungan OffSec | Kualitas laporan klien, disiplin lingkup nyata, pengelolaan pemangku kepentingan | Catatan lab aman, temuan tertulis ditinjau, pengalaman uji ulang | "Ceritakan temuan lengkap dengan prasyarat dan kriteria uji ulang." |
-| **OSCP+** | Pemegang mengikuti jalur PEN-200 dengan label terkini menurut ketentuan penerbit | Bahwa label lama otomatis setara, atau bahwa ia menguasai pelaporan klien | Verifikasi penerbit, tanggal perolehan, artefak praktik | "Label mana di sistem verifikasi penerbit, dan kapan dicek?" |
+| **OSCP+** | Pemegang mengikuti jalur OSCP dengan label terkini menurut ketentuan penerbit | Bahwa label lama otomatis setara, atau bahwa ia menguasai pelaporan klien | Verifikasi penerbit, tanggal perolehan, artefak praktik | "Label mana di sistem verifikasi penerbit, dan kapan dicek?" |
 | **CEH / CEH AI** | Penguasaan peta konsep dan kosakata ofensif yang luas menurut silabus | Keahlian praktis mendalam, kerahasiaan, analisis dampak | Kredensial praktis, catatan lab, laporan tiruan ditinjau | "Berikan contoh saat hasil alat bertentangan dengan bukti lapangan." |
 | **CEH (Practical)** | Menyelesaikan tugas praktis sesuai rancangan penerbit | Komunikasi klien, aspek hukum, perilaku di luar skenario | Penilaian praktis lain, pengalaman dengan pengawasan | "Apa yang Anda lakukan saat petunjuk tidak jelas?" |
 | **CPENT / CPENT AI** | Daya tahan praktis lintas lingkungan sesuai desain penerbit, termasuk laporan | Bahwa proyek nyata menyerupai tantangan itu, atau bahwa ia bekerja tanpa pengawasan | Rekam proyek berotorisasi, laporan ditinjau senior | "Asumsi apa yang Anda pakai, dan kontrol apa yang menghentikan Anda?" |
@@ -283,7 +283,7 @@ mengumpulkan sinyal yang tidak dipakai timnya. Itu soal salah sinyal.
 ## Studi kasus 1 — Dua label satu keluarga
 
 **Konteks.** "Rendi" adalah analis infrastruktur di organisasi fiktif yang akan
-membangun tim pengujian internal. Perusahaan membiayai satu kredensial PEN-200.
+membangun tim pengujian internal. Perusahaan membiayai satu kredensial OSCP.
 Forum terbelah: OSCP disebut "yang asli", OSCP+ disebut "pengganti". Ia tidak
 punya pengalaman pengujian formal, tetapi memiliki mesin virtual pribadi yang
 terisolasi dari jaringan kantor.
@@ -293,10 +293,10 @@ terbagi antara pekerjaan dan keluarga. Anggaran hanya untuk satu pendaftaran.
 Ia tidak boleh mengulang klaim status kredensial tanpa melihat sumbernya.
 
 **Keputusan.** Rendi memilih berdasarkan sumber, bukan julukan forum. Ia membuka
-halaman PEN-200 pada tanggal keputusan, mencatat label yang muncul, dan
+halaman resmi OffSec pada tanggal keputusan, mencatat label yang muncul, dan
 menuliskan perbedaan pemeliharaan kredensial sebagai **pengamatan bertanggal**,
 bukan hukum permanen. Ia membaca sepuluh lowongan: tujuh menyebut "OSCP atau
-setara", dua tidak menyebut kredensial, satu menyebut label PEN-200 terkini.
+setara", dua tidak menyebut kredensial, satu menyebut label OSCP terkini.
 Ia memilih label yang tercantum pada jalur yang ia ikuti, lalu mengajukan dana
 pendaftaran **dan** waktu tinjauan rekan atas dua artefak: catatan laboratorium
 serta temuan tiruan yang disunting.
@@ -355,7 +355,7 @@ juga tidak boleh menjanjikan kredensial yang belum terverifikasi.
 yang diterima. "CEH wajib" berarti kosakata bersama, dibuktikan dengan
 kredensial itu **atau** catatan laboratorium. "OSCP nilai plus" berarti
 ketekunan, dengan alternatif portofolio aman. "CPENT lebih disukai" berarti
-penalaran lintas lingkungan plus tulisan; ia menanyakan label PEN-200 terkini
+penalaran lintas lingkungan plus tulisan; ia menanyakan label OSCP terkini
 kepada kandidat OSCP+.
 
 Rubrik wawancara disamakan: masing-masing menjelaskan temuan tersunting —
@@ -381,7 +381,7 @@ kalimat menjadi kebutuhan bukti, lalu memutuskan celah mana yang perlu ditutup.
 |---|---|---|
 | "CEH wajib" | Kosakata bersama dan peta kategori, sering dari templat HR | Apakah catatan laboratorium atau laporan tersunting diterima sebagai "setara"? |
 | "OSCP lebih disukai" | Kenyamanan dengan kerja praktis yang panjang | Apakah penilaian praktis lain atau portofolio aman diterima? |
-| "OSCP+ tercantum" | Kandidat mengikuti label PEN-200 terkini | Label mana yang tercatat di verifikasi penerbit, dan kapan dicek? |
+| "OSCP+ tercantum" | Kandidat mengikuti label OSCP terkini | Label mana yang tercatat di verifikasi penerbit, dan kapan dicek? |
 | "CPENT nilai plus" | Daya tahan lintas lingkungan dan kewajiban laporan | Mintalah contoh laporan yang sudah disunting, bukan demonstrasi teknis |
 | "CEH atau setara" | Filter kata kunci yang belum dirapikan | Tanyakan definisi "setara" sebelum mengirim lamaran |
 | "Minimal N tahun pengalaman" | Proksi untuk pertimbangan di bawah pengawasan | Ceritakan keputusan konkret, bukan hanya tanggal mulai kerja |
@@ -595,7 +595,7 @@ Lembar kerja pendamping tersedia di
 | **Kredensial** | Penilaian pihak ketiga yang dicatat menurut aturan penerbit |
 | **Penerbit** | Organisasi yang menetapkan, menyelenggarakan, dan memverifikasi penilaian |
 | **Sinyal** | Apa yang boleh disimpulkan orang lain dari kredensial atau artefak |
-| **OSCP+** | Label terkini dalam keluarga PEN-200 OffSec menurut pengamatan bertanggal; perbedaannya terletak pada kebijakan pemeliharaan kredensial |
+| **OSCP+** | Label terkini dalam keluarga OffSec menurut pengamatan bertanggal; perbedaannya terletak pada kebijakan pemeliharaan kredensial |
 | **CEH (Practical)** | Varian CEH yang menambah sinyal penerapan dalam skenario terkurasi penerbit |
 | **CPENT** | Kredensial EC-Council yang diposisikan untuk penalaran praktis lintas lingkungan dan pelaporan |
 | **Prasyarat** | Syarat atau anjuran yang ditetapkan penerbit sebelum seseorang mengikuti penilaian |
@@ -614,8 +614,8 @@ Lembar kerja pendamping tersedia di
 
 ## Referensi dan verifikasi
 
-- **OffSec — halaman program PEN-200:**
-  [offsec.com/courses/pen-200](https://www.offsec.com/courses/pen-200/).
+- **OffSec — halaman program OSCP:**
+  [offsec.com](https://www.offsec.com/).
   Halaman ini kami cek **27 Nov 2026** dan menampilkan OSCP serta OSCP+.
   Verifikasi ulang label, ketentuan, dan cakupan pada tanggal Anda mendaftar;
   artikel ini tidak menyalin durasi, jumlah soal, ambang, harga, aturan ulang,

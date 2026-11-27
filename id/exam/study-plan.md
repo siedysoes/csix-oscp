@@ -1,8 +1,8 @@
 # Rencana Belajar Praktis
 
-> **Sumber belajar independen dan tidak resmi.** Ditulis oleh pembelajar, bukan OffSec. OSCP, OSCP+, PEN-200, Kali, dan tanda terkait milik pemiliknya; tidak ada afiliasi, materi resmi, bocoran soal, atau lab resmi di sini. Latihan mengandaikan lab milik sendiri atau sistem dengan izin tertulis. Fokus: **proses, keputusan, bukti, pertahanan** — tanpa perintah, payload, langkah eksploitasi, eskalasi hak, penghindaran deteksi, perpindahan antar sistem, atau weaponisasi. Bukan nasihat hukum, keuangan, pajak, atau regulasi.
+> **Sumber belajar independen dan tidak resmi.** Ditulis oleh pembelajar, bukan OffSec. OSCP, OSCP+, Kali, dan tanda terkait milik pemiliknya; tidak ada afiliasi, materi resmi, bocoran soal, atau lab resmi di sini. Latihan mengandaikan lab milik sendiri atau sistem dengan izin tertulis. Fokus: **proses, keputusan, bukti, pertahanan** — tanpa perintah, payload, langkah eksploitasi, eskalasi hak, penghindaran deteksi, perpindahan antar sistem, atau weaponisasi. Bukan nasihat hukum, keuangan, pajak, atau regulasi.
 >
-> **Status berubah.** Saat laman resmi PEN-200 ditelusuri pada 27 Nov 2026, laman itu menampilkan OSCP dan OSCP+ sebagai dua sebutan yang dibedakan — pengamatan bertanggal, bukan fakta permanen. Sebelum membeli atau menjadwalkan, buka situs resmi dan catat tanggalnya. Artikel ini **tidak** menyatakan durasi ujian, jumlah soal, nilai lulus, harga, aturan ujian ulang, masa berlaku, angka CPE/CPD, bobot domain, atau nomor versi sebagai fakta. Semua detail itu berstatus `unknown` sampai diverifikasi dari sumber primer.
+> **Status berubah.** Saat laman resmi OffSec ditelusuri pada 27 Nov 2026, laman itu menampilkan OSCP dan OSCP+ sebagai dua sebutan yang dibedakan — pengamatan bertanggal, bukan fakta permanen. Sebelum membeli atau menjadwalkan, buka situs resmi dan catat tanggalnya. Artikel ini **tidak** menyatakan durasi ujian, jumlah soal, nilai lulus, harga, aturan ujian ulang, masa berlaku, angka CPE/CPD, bobot domain, atau nomor versi sebagai fakta. Semua detail itu berstatus `unknown` sampai diverifikasi dari sumber primer.
 
 ## Tujuan belajar
 
@@ -563,7 +563,7 @@ Keputusan: [lanjut / tunda]  Alasan: [satu paragraf]
 
 ## Referensi dan verifikasi
 
-- Situs resmi PEN-200 — [offensive-security.com](https://www.offensive-security.com/) dan halaman program terkait. Sumber primer untuk status, syarat, kebijakan; pengamatan 27 Nov 2026 hanya berlaku pada tanggal itu.
+- Situs resmi OSCP — [offensive-security.com](https://www.offensive-security.com/) dan halaman program terkait. Sumber primer untuk status, syarat, kebijakan; pengamatan 27 Nov 2026 hanya berlaku pada tanggal itu.
 - NIST SP 800-115 — acuan umum perencanaan pengujian; periksa status terkini atau dokumen penggantinya.
 - PTES — acuan industri berbasis tahapan; verifikasi struktur yang dipublikasikan saat ini.
 - OWASP ASVS dan OWASP Testing Guide — acuan web; cek rilis terbaru sebelum memakai checklist.

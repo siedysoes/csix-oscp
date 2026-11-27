@@ -1,6 +1,6 @@
 # OSCP vs CEH, CPENT & OSCP+
 
-> **Independent, unofficial study resource.** OSCP, OSCP+, PEN-200, OffSec,
+> **Independent, unofficial study resource.** OSCP, OSCP+, OffSec,
 > CEH, CPENT, EC-Council, and Kali are trademarks of their owners. No
 > affiliation, official courseware, exam dumps, or reproduced labs; no guarantee
 > about employment effects. **Authorized testing only:** labs you own or systems
@@ -90,7 +90,7 @@ exam guide, FAQ, and certification policies when a detail matters.
 
 The most common confusion in this comparison is the relationship between
 OSCP and OSCP+. On the pages checked on 27 November 2026, OffSec presents them
-as arising from the same PEN-200-aligned assessment: passing leads to both the
+as arising from the same OSCP-aligned assessment: passing leads to both the
 OSCP credential and the OSCP+ designation, with the practical work and report
 being the common core. The published difference concerns the *designation's
 time dimension*: the page describes OSCP as not expiring and OSCP+ as
@@ -638,8 +638,8 @@ policies without notice; re-open every link, follow it to the current exam
 guide and certification policy, and confirm the date before spending money or
 describing what you hold. If a page moves, use the issuer's main site.
 
-- **OffSec — PEN-200 / OSCP**,
-  <https://www.offsec.com/courses/pen-200/>. Checked 27 Nov 2026: hands-on
+- **OffSec — OSCP**,
+  <https://www.offsec.com/>. Checked 27 Nov 2026: hands-on
   framing, recommended Linux/Windows/networking/scripting familiarity, OSCP and
   OSCP+ with differing lifecycle language. *Caveat:* commercial page; verify
   rules and terms in the linked guide and help center.

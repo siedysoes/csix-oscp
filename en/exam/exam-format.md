@@ -1,6 +1,6 @@
 # OSCP Exam Format & Domains
 
-> **Independent, unofficial study resource.** OSCP, OSCP+, PEN-200, OffSec,
+> **Independent, unofficial study resource.** OSCP, OSCP+, OffSec,
 > Kali, and other credential or product names are trademarks of their respective
 > owners. This site is not affiliated with or endorsed by OffSec and contains no
 > official courseware, exam dumps, lab reproductions, or copyrighted material.
@@ -17,7 +17,7 @@
    pass mark, price, retake rule, validity term, CPE figure, or domain weight.
 2. Place any exam claim on a **source ladder** and attach a dated confidence label.
 3. Locate the current certification page and official exam guide or FAQ from
-   [offsec.com/courses/pen-200/](https://www.offsec.com/courses/pen-200/),
+   [offsec.com](https://www.offsec.com/),
    recording URL and date.
 4. Distinguish an **officially published** objective list from a prep-site
    interpretation, and say "not officially published" when none is found.
@@ -39,7 +39,7 @@ A page titled "Exam Format & Domains" is expected to deliver a time limit, a
 machine count, a question count, a pass mark, a price, a retake rule, and a list
 of weighted domains. This one does none of that, on purpose.
 
-OffSec's PEN-200 page was checked on **27 Nov 2026** and then presented both
+OffSec's OSCP page was checked on **27 Nov 2026** and then presented both
 **OSCP** and **OSCP+** branding. That is a dated observation, not a promise
 about which designation or policy applies to you next month. A marketing page
 is not a candidate policy.
@@ -80,7 +80,7 @@ Sort claims by provenance before believing them.
 
 | Tier | Source | Good for | Failure mode |
 |---|---|---|---|
-| 1 | Live pages on [offsec.com](https://www.offsec.com/), especially [the PEN-200 page](https://www.offsec.com/courses/pen-200/) | Current status, official wording, policy links | Pages change; date every look |
+| 1 | Live pages on [offsec.com](https://www.offsec.com/), especially [the OSCP page](https://www.offsec.com/) | Current status, official wording, policy links | Pages change; date every look |
 | 1b | Issuer's exam guide, FAQ, handbook, or policy PDF linked from tier 1 | Objectives, eligibility, delivery | Superseded PDFs circulate; check the date printed inside |
 | 2 | Authorized training partner, written dated answer | Course alignment, local logistics | Marketing incentives; verbal answers |
 | 3 | Public frameworks: [NIST SP 800-115](https://csrc.nist.gov/publications/detail/sp/800-115/final), [OWASP](https://owasp.org/), [MITRE ATT&CK](https://attack.mitre.org/) | Understanding the subject matter | Not exam policy; no pass mark |
@@ -111,7 +111,7 @@ decision sources in the same log but in their own column.
 Treat this as a repeatable investigation; record what you actually did.
 
 1. **Start at the source.** Open
-   [offsec.com/courses/pen-200/](https://www.offsec.com/courses/pen-200/) and
+   [offsec.com](https://www.offsec.com/) and
    follow links to current certification and candidate information; root-first
    avoids deep links inherited from old blogs.
 2. **Record what the page says.** Note the title, exact URL, date, and the
@@ -220,7 +220,7 @@ never stops keeps producing confident answers from weak sources.
                                  |
                                  v
   +--------------------------------------------------------------+
-  | A. Open offsec.com/courses/pen-200/ TODAY. Record date, URL, |
+  | A. Open offsec.com TODAY. Record date, URL, |
   |    title, and exact OSCP / OSCP+ wording shown.              |
   +------------------------------+-------------------------------+
                                  |
@@ -318,7 +318,7 @@ A verification log lets your future self audit your past self.
 
 | Date checked | Claim / question | Source + version | Tier | Exact quote / observation | Confidence | Action | Next review |
 |---|---|---|---|---|---|---|---|
-| 2026-11-27 | What does PEN-200 say today? | official page, title recorded | 1 | Presented OSCP and OSCP+ wording | Verified-on-date | Dated observation only | Before registration |
+| 2026-11-27 | What does OSCP say today? | official page, title recorded | 1 | Presented OSCP and OSCP+ wording | Verified-on-date | Dated observation only | Before registration |
 | 2026-11-27 | Is a guide / FAQ linked? | link from official page | 1b | `[title, version, effective date]` | Verified-on-date if found | Primary format source | Before study pivot |
 | 2026-11-27 | "Limit is `[N]` hours." | prep blog | 4 | Claim present, no visible date | Reported-unverified | Ignore for planning | If guide found |
 | 2026-11-27 | "Domains are `[list]`." | forum PDF | 4 | Undated attachment | Reported-unverified | Do not adopt | Immediately |
@@ -381,7 +381,7 @@ builds an eight-week plan and promises her manager certification by a fixed date
 **Constraints.** Limited study time, a fixed budget, and a manager counting on
 the deadline.
 
-**Decisions.** Before paying, she opens the PEN-200 page, follows the guide and
+**Decisions.** Before paying, she opens the OSCP page, follows the guide and
 FAQ links, and records URL, date, and exact wording — including "not found on
 `[date]`". She labels the blog "tier 4, reported-unverified, no visible date"
 and logs its claims as placeholders. Her manager confirms in writing that the
@@ -402,7 +402,7 @@ Each calls the other misinformed, and one member already bought materials.
 zones, and a wrong "win" that would fracture it.
 
 **Decisions.** They adopt one rule: *no version assertion without a URL and a
-date*. In a joint session each opens the PEN-200 page independently and reports
+date*. In a joint session each opens the OSCP page independently and reports
 what they see, including "not found". They record any printed version and
 effective date, mark the PDF and screenshot "tier 4, stale", and declare no
 winner by vote. The log reads "unresolved as of `[date]`". They study
@@ -451,7 +451,7 @@ official. Open the issuer's site or record "not found on `[date]`".
 
 </details>
 
-**Q2.** The PEN-200 page shows two designation names. What is defensible?
+**Q2.** The OSCP page shows two designation names. What is defensible?
 
 <details><summary>Key</summary>
 
@@ -700,8 +700,8 @@ Review trigger: [date or event]
 
 ## References and verification
 
-- **OffSec PEN-200 / OSCP page:**
-  [offsec.com/courses/pen-200/](https://www.offsec.com/courses/pen-200/) — start
+- **Official OSCP page:**
+  [offsec.com](https://www.offsec.com/) — start
   here for current wording and links. Checked **27 Nov 2026**; labels and
   policies can change.
 - **Official exam guide and FAQ:** follow links from the page above, not a
@@ -723,7 +723,7 @@ Review trigger: [date or event]
 - **Past-paper and "dump" sites** — avoided: unverifiable and stale.
 - **Vendor statistics and learner quotes** — marketing claims, not guarantees.
 
-**Verification caveat.** On **27 Nov 2026** the PEN-200 page presented OSCP and
+**Verification caveat.** On **27 Nov 2026** the OSCP page presented OSCP and
 OSCP+ branding. No duration, machine or question count, pass mark, price, retake
 rule, validity term, CPE figure, scoring detail, or weighting is stated here as
 fact. Verify all of it on the official page and guide/FAQ before relying on it.
@@ -743,39 +743,6 @@ Companion guides on the published site:
 - [Companion: Core Domains: Linux, AD, Web, Binary](https://siedysoes.github.io/csix-oscp/#/en/exam/core-domains)
 - [Companion: Costs, Validity & CPD](https://siedysoes.github.io/csix-oscp/#/en/exam/cost-validity)
 - [Companion: Scope, Authorization & Ethics](https://siedysoes.github.io/csix-oscp/#/en/fundamentals/scope-and-ethics)
-
-## Mapping to the official PEN-200 objectives
-
-This is a **reading map**, not a syllabus copy. The left column follows broad
-topic areas on the OffSec PEN-200 page checked **27 Nov 2026**; wording can
-change. The middle column points to the CSIX article covering that area
-conceptually. The right column marks what we leave to the official course or an
-authorised lab.
-
-| Official PEN-200 topic area (page wording, 27 Nov 2026) | CSIX article | What we cover here | Not provided here |
-|---|---|---|---|
-| Introduction to cybersecurity and a learning strategy | [What Is OSCP](../fundamentals/what-is-oscp.md), [A Practical Study Plan](study-plan.md) | Fit, prerequisites, planning | Official module order or portal walkthrough |
-| Enumeration and information gathering, vulnerability scanning and assessment | [Methodology Map: From Scope to Report](../fundamentals/methodology-map.md), [Scope, Authorization & Ethics](../fundamentals/scope-and-ethics.md) | Scope, evidence, gates, stop rules | Scan commands, tool setup, target workflows |
-| Encryption and cryptography | [Core Domains: Linux, AD, Web, Binary](core-domains.md) | Why crypto matters to evidence, trust, and reporting | Algorithm drills or key-cracking procedures |
-| Web/application and client-side topics; password attacks; AV evasion mentioned on the page | [Core Domains: Linux, AD, Web, Binary](core-domains.md), [Labs, CTFs & Cyber Ranges](labs-and-ranges.md) | Concepts, evidence questions, defensive takeaways | Payloads, injection steps, evasion, password recipes |
-| Windows/Linux privilege escalation and lateral movement, pivoting and tunnelling | [Core Domains: Linux, AD, Web, Binary](core-domains.md), [Scope, Authorization & Ethics](../fundamentals/scope-and-ethics.md) | Why access boundaries matter and how to document them | Escalation recipes, pivoting steps, tunnelling setup |
-| Active Directory authentication and lateral movement | [Core Domains: Linux, AD, Web, Binary](core-domains.md) | Trust, identity, and evidence concepts | AD attack chains |
-| AWS cloud infrastructure | [Core Domains: Linux, AD, Web, Binary](core-domains.md), [Labs, CTFs & Cyber Ranges](labs-and-ranges.md) | Shared-responsibility thinking and safe cloud-lab hygiene | Cloud attack scripts |
-| Common tools and commands named by the page | [OSCP Exam Format & Domains](exam-format.md), [Labs, CTFs & Cyber Ranges](labs-and-ranges.md) | How to verify claims and run a safe lab session | Command syntax or weaponised usage |
-| Evidence gathering for proof of work and hands-on labs | [Report Writing & Evidence](report-and-evidence.md), [Building a Safe Portfolio](../career/safe-portfolio.md) | Evidence quality and disclosure | Exam submission mechanics as fact |
-
-**Reading route.** Work in this order: [What Is OSCP](../fundamentals/what-is-oscp.md) → [OSCP vs CEH, CPENT & OSCP+](../fundamentals/oscp-vs-others.md) → [Scope, Authorization & Ethics](../fundamentals/scope-and-ethics.md) → [Methodology Map: From Scope to Report](../fundamentals/methodology-map.md) → [OSCP Exam Format & Domains](exam-format.md) → [Labs, CTFs & Cyber Ranges](labs-and-ranges.md) → [Core Domains: Linux, AD, Web, Binary](core-domains.md) → [Report Writing & Evidence](report-and-evidence.md) → [A Practical Study Plan](study-plan.md) → [Costs, Validity & CPD](cost-validity.md). Then choose among [Careers After OSCP](../career/oscp-careers.md), [Building a Safe Portfolio](../career/safe-portfolio.md), and [Next Certifications & Skills](../career/next-steps.md). Treat each arrow as a gate: explain the previous checklist before moving on.
-
-**Verification log for this mapping.**
-
-| Date checked | Official source | Observation recorded | Confidence | Next review |
-|---|---|---|---|---|
-| 27 Nov 2026 | [PEN-200 page](https://www.offsec.com/courses/pen-200/) | Page lists the broad topic areas above and presents OSCP/OSCP+ branding | High for this dated observation; not a permanent policy statement | Before purchase, enrolment, or exam booking |
-
-This mapping is **unofficial**: it is not a syllabus copy, not testing
-permission, and not a course replacement. Where the official page names an
-offensive technique, we explain the idea, its evidence, and the defensive
-lesson — never the procedure.
 
 ## See also
 

@@ -31,9 +31,9 @@ depth and structure; never copy its sentences or cases.
 
 ## Safety and accuracy rules — read this twice
 
-- Independent, **unofficial** study resource. OSCP, OSCP+, PEN-200, OffSec,
+- Independent, **unofficial** study resource. OSCP, OSCP+, OffSec,
   Kali, and other credential or product names are trademarks of their owners.
-  No affiliation, no official courseware, no exam dumps, noreproduced labs.
+  No affiliation, no official courseware, no exam dumps, no reproduced labs.
 - **Authorized testing only.** This site teaches process, judgment, evidence,
   reporting, and defense. **No commands, payloads, exploit steps, privilege
   escalation recipes, evasion techniques, pivoting procedures, or
@@ -42,7 +42,7 @@ depth and structure; never copy its sentences or cases.
   how to reason about it, how to document it, and how to defend it. Where the
   official syllabus names a technique, describe the *idea and the defensive
   lesson* — never the steps.
-- The brand used across this site is **CSIX OSCP**. OffSec's PEN-200 page was
+- The brand used across this site is **CSIX OSCP**. OffSec's OSCP page was
   checked **27 Nov 2026** and presents **OSCP** and **OSCP+** (lifetime OSCP;
   OSCP+ as a time-limited designation with renewal paths). Treat every such
   detail as a dated observation, not a permanent fact. **Do not assert exam

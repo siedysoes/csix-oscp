@@ -1,6 +1,6 @@
 # Membangun Portofolio yang Aman
 
-> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, PEN-200, OffSec,
+> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, OffSec,
 > Kali, dan nama produk atau sertifikasi lainnya adalah merek dagang dari
 > pemiliknya. Situs CSIX OSCP tidak berafiliasi dengan maupun disetujui oleh
 > pemilik merek tersebut, tidak memuat materi kursus resmi, bancsoal, atau

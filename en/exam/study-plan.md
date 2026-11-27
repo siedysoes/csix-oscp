@@ -1,8 +1,8 @@
 # A Practical Study Plan
 
-> **Independent, unofficial study resource.** CSIX OSCP is written by learners, not by OffSec. OSCP, OSCP+, PEN-200, OffSec, Kali, and related names are trademarks of their respective owners. There is no affiliation, endorsement, official courseware, exam dump, or reproduced lab material here. Every activity described assumes a lab you own or a target covered by explicit written permission. This article is about **habits, decisions, boundaries, and evidence** — it contains no commands, payloads, exploit steps, privilege-escalation recipes, evasion techniques, pivoting procedures, or weaponisation. Core domains are discussed conceptually: what an idea is, what evidence would prove it, how to reason about it, how to document it, and how to defend it. Education only; not legal, financial, tax, or regulatory advice.
+> **Independent, unofficial study resource.** CSIX OSCP is written by learners, not by OffSec. OSCP, OSCP+, OffSec, Kali, and related names are trademarks of their respective owners. There is no affiliation, endorsement, official courseware, exam dump, or reproduced lab material here. Every activity described assumes a lab you own or a target covered by explicit written permission. This article is about **habits, decisions, boundaries, and evidence** — it contains no commands, payloads, exploit steps, privilege-escalation recipes, evasion techniques, pivoting procedures, or weaponisation. Core domains are discussed conceptually: what an idea is, what evidence would prove it, how to reason about it, how to document it, and how to defend it. Education only; not legal, financial, tax, or regulatory advice.
 >
-> **Status check (dated observation).** A review of OffSec's PEN-200 page on **27 Nov 2026** showed both **OSCP** and **OSCP+** presented, with different validity framing between them. That is a snapshot, not a permanent rule. Do not treat exam duration, question count, pass mark, price, retake rules, validity terms, CPD/CPE figures, domain weights, or version numbers as settled facts. Verify anything that matters on [offsec.com](https://www.offsec.com/) and the current PEN-200 product page before you spend time or money. Vendor statistics and learner quotes are marketing claims, not guarantees about your outcome.
+> **Status check (dated observation).** A review of OffSec's OSCP page on **27 Nov 2026** showed both **OSCP** and **OSCP+** presented, with different validity framing between them. That is a snapshot, not a permanent rule. Do not treat exam duration, question count, pass mark, price, retake rules, validity terms, CPD/CPE figures, domain weights, or version numbers as settled facts. Verify anything that matters on [offsec.com](https://www.offsec.com/) and the current OSCP product page before you spend time or money. Vendor statistics and learner quotes are marketing claims, not guarantees about your outcome.
 
 ## Learning objectives
 
@@ -288,7 +288,7 @@ These cases are invented and contain no technical procedure. Each shows how the 
 
 **Constraints.** No mentor, limited budget, thin fundamentals, confusion about which credential path is current.
 
-**Decisions.** He declines in writing, citing policy, malware, and false-confidence risk. Weeks 1–3 go to foundational documentation and concept cards. His ledger records the forum's "current version" claim as low confidence; he checks [offsec.com](https://www.offsec.com/) and the PEN-200 page directly, notes the 27 Nov 2026 observation about OSCP and OSCP+, and leaves unknown fields blank. His study group reviews reasoning on self-written scenarios, never answers. When it argues that popularity equals verification, he records that popularity is not a primary source.
+**Decisions.** He declines in writing, citing policy, malware, and false-confidence risk. Weeks 1–3 go to foundational documentation and concept cards. His ledger records the forum's "current version" claim as low confidence; he checks [offsec.com](https://www.offsec.com/) and the OSCP page directly, notes the 27 Nov 2026 observation about OSCP and OSCP+, and leaves unknown fields blank. His study group reviews reasoning on self-written scenarios, never answers. When it argues that popularity equals verification, he records that popularity is not a primary source.
 
 **What this teaches.** Diagnosis before purchase, primary sources before forums, and a boundary around what a study group may do. A credential can be a goal without becoming an unquestioned set of claims.
 
@@ -533,7 +533,7 @@ Unknown: [unverified item]   Decision: [proceed / defer + date]
 
 ## References and verification
 
-- **OffSec** — [offsec.com](https://www.offsec.com/) and the current PEN-200 / OSCP product pages. Check catalogue, scope of the offering, policies, and renewal directly. A page check on **27 Nov 2026** showed OSCP and OSCP+ presented with differing validity framing; that is a dated observation, not a permanent fact. Verify again at any purchase or booking decision.
+- **OffSec** — [offsec.com](https://www.offsec.com/) and the current official OSCP product pages. Check catalogue, scope of the offering, policies, and renewal directly. A page check on **27 Nov 2026** showed OSCP and OSCP+ presented with differing validity framing; that is a dated observation, not a permanent fact. Verify again at any purchase or booking decision.
 - **NIST SP 800-115** — general technical testing guidance; confirm its current status and any successor document before relying on it.
 - **PTES** — a phase-oriented industry reference; verify the currently published structure rather than memorising an old outline.
 - **OWASP ASVS and OWASP Testing Guide** — web-focused references; check the current release and treat checklists as prompts, not verdicts.

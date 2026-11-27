@@ -1,6 +1,6 @@
 # Domain Inti: Linux, AD, Web, Binary
 
-> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, PEN-200, OffSec, Kali, dan nama kredensial atau produk lainnya adalah merek dagang pemiliknya. CSIX OSCP tidak berafiliasi dengan dan tidak didukung oleh OffSec, serta tidak memuat materi kursus resmi, bocoran soal, maupun reproduksi lab. Halaman PEN-200 OffSec diperiksa pada **27 Nov 2026** dan menampilkan OSCP serta OSCP+; halaman itu juga menyebut area teknis seperti Linux, Active Directory, aplikasi web, dan dasar biner. Kami memakai penyebutan tersebut sebagai **peta konseptual**, bukan janji bobot, urutan, durasi, format, atau hasil penilaian. Verifikasi rincian apa pun di halaman resmi.
+> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, OffSec, Kali, dan nama kredensial atau produk lainnya adalah merek dagang pemiliknya. CSIX OSCP tidak berafiliasi dengan dan tidak didukung oleh OffSec, serta tidak memuat materi kursus resmi, bocoran soal, maupun reproduksi lab. Halaman resmi OffSec diperiksa pada **27 Nov 2026** dan menampilkan OSCP serta OSCP+; halaman itu juga menyebut area teknis seperti Linux, Active Directory, aplikasi web, dan dasar biner. Kami memakai penyebutan tersebut sebagai **peta konseptual**, bukan janji bobot, urutan, durasi, format, atau hasil penilaian. Verifikasi rincian apa pun di halaman resmi.
 >
 > **Hanya pengujian dengan otorisasi.** Setiap contoh di sini mengandaikan lab milik sendiri atau sistem dengan izin tertulis eksplisit. Artikel ini membahas ide, bukti, penalaran, dokumentasi, dan pertahanan — **tanpa perintah, payload, langkah eksploitasi, resep eskalasi hak, teknik evasion, prosedur pivoting, maupun weaponisasi**. Bila silabus resmi menyebut sebuah teknik, yang dibahas di sini adalah *gagasan dan pelajaran pertahanannya*, bukan cara melakukannya.
 >
@@ -21,6 +21,29 @@ Setelah mempelajari artikel ini, pembaca seharusnya mampu:
 7. Memakai diagram bercabang, tiga studi kasus fiktif, dan templat untuk melatih keputusan secara terdokumentasi di lab berizin.
 
 Jika poin 2, 3, dan 6 belum bisa Anda lakukan, pembaca boleh saja mengetahui banyak istilah teknis, tetapi belum mampu memutuskan *apa yang benar-benar terbukti* dan *kapan harus berhenti*. Kedua keputusan itu lebih menentukan mutu kerja daripada hafalan nama alat.
+
+## Apa yang benar-benar Anda pelajari untuk OSCP
+
+Calon peserta biasanya ingin jawaban konkret, bukan nama kursus. Jawaban yang
+berguna adalah **pertanyaan yang mampu Anda jawab dan artefak yang mampu Anda
+tunjukkan**. Tabel berikut menyebut area belajar dalam bahasa teknis yang jujur:
+apa yang dipahami, bukti apa yang menunjukkan pemahaman itu, serta apa yang
+diambil pembaca pertahanan. Ini bukan daftar prosedur.
+
+| Area belajar | Yang dikenali | Bukti pemahaman | Catatan pertahanan |
+|---|---|---|---|
+| Pengumpulan informasi dan lingkup | Daftar aset, batas, aturan engagement, serta kondisi berhenti membatasi setiap keputusan | Catatan lingkup bertanggal, inventaris aset bersumber, daftar sistem yang dikecualikan | Kejelasan kepemilikan mencegah pengujian tidak sengaja |
+| Sistem Linux | Identitas proses, kepemilikan, izin, konfigurasi layanan, dan kebijakan saling berpengaruh | Peta identitas layanan, snapshot izin, klaim berlabel pengamatan/inferensi | Layanan hak sempit, delegasi ditinjau, baseline konfigurasi |
+| Windows dan Active Directory | Identitas, grup bersarang, hak terdelegasi, arah trust, dan usia kredensial menentukan akses efektif | Peta grup dan delegasi bertanggal, rantai identitas ke sumber daya | Lebih sedikit akun istimewa, administrasi bertingkat, kredensial layanan berumur pendek |
+| Aplikasi web | Data tidak tepercaya masuk ke keputusan server; autentikasi, otorisasi, dan sesi adalah tiga hal berbeda | Skema alur data, inventaris kontrol, observasi salinan uji bertanda waktu | Validasi di server, encoding kontekstual, otorisasi per peran |
+| Dasar biner dan memori | Metadata build, mitigasi, dan artefak tepat menentukan keyakinan atas temuan | Hash artefak, versi alat, catatan build, log inferensi | Toolchain mutakhir, SBOM, pelacakan advisori, telemetri crash |
+| Cloud dan batas bersama | Tanggung jawab bersama dan identitas mengubah makna sebuah temuan | Matriks tanggung jawab dan catatan pembongkaran lab cloud | Kepemilikan eksplisit, peran sempit, aksi administratif tercatat |
+| Konsep perpindahan jaringan | Jangkauan jaringan mengubah dampak, dan batas resmi tidak boleh dilintasi diam-diam | Diagram segmen yang disetujui plus log keputusan | Segmentasi, egress dipantau, titik lompat terdokumentasi |
+| Bukti dan pelaporan | Aktivitas diubah menjadi klaim yang bisa ditinjau: lingkup, waktu, sumber, keterbatasan | Templat temuan, log bukti, checklist QA | Laporan menjadi masukan perbaikan, bukan cerita |
+
+Jika pembaca bisa mengisi kolom tengah tanpa daftar perintah, ia telah menangkap
+bagian OSCP yang paling bisa dipindahkan ke mana saja. Mekaniknya ada di
+pelatihan resmi dan lab milik sendiri; penilaiannya ada di sini.
 
 ---
 
@@ -424,7 +447,7 @@ Jawab dengan suara keras sebelum membuka kunci. Latihan ini berupa skenario kepu
 
 Rujukan berikut adalah titik awal, bukan pengganti verifikasi. Periksa judul, tanggal revisi, dan dokumen penerusnya sebelum memakai daftar periksa apa pun.
 
-- **Halaman PEN-200 OffSec** — [offsec.com/courses/pen-200](https://www.offsec.com/courses/pen-200/). Diperiksa **27 Nov 2026**; menampilkan OSCP dan OSCP+ serta menyebut area teknis yang dipetakan secara konseptual di artikel ini. **Jangan** menganggap durasi, jumlah soal, nilai lulus, harga, aturan ulang, masa berlaku, angka CPE, atau bobot domain sebagai fakta permanen tanpa kutipan resmi bertanggal.
+- **Halaman resmi OffSec** — [offsec.com](https://www.offsec.com/). Diperiksa **27 Nov 2026**; menampilkan OSCP dan OSCP+ serta menyebut area teknis yang dipetakan secara konseptual di artikel ini. **Jangan** menganggap durasi, jumlah soal, nilai lulus, harga, aturan ulang, masa berlaku, angka CPE, atau bobot domain sebagai fakta permanen tanpa kutipan resmi bertanggal.
 - **NIST SP 800-115**, *Technical Guide to Information Security Testing and Assessment* — rujukan metodologi pengujian umum. Konfirmasi status revisi atau dokumen penerusnya.
 - **NIST SP 800-53 dan NIST Cybersecurity Framework** — berguna untuk merumuskan bahasa penguatan dan pemantauan. Verifikasi revisi terkini serta penerapannya di organisasi Anda.
 - **MITRE ATT&CK** — basis pengetahuan perilaku pihak lawan untuk memikirkan cakupan pertahanan, **bukan** kumpulan instruksi dan bukan blueprint ujian. Periksa tanggal pembaruan.

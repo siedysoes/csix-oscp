@@ -1,6 +1,6 @@
 # Scope, Authorization & Ethics
 
-> **Independent, unofficial study resource.** OSCP, OSCP+, PEN-200, OffSec,
+> **Independent, unofficial study resource.** OSCP, OSCP+, OffSec,
 > Kali, and other credential or product names are trademarks of their
 > respective owners. This site is not affiliated with, sponsored by, or
 > endorsed by OffSec. It contains no official courseware, exam questions, or
@@ -327,7 +327,7 @@ boundary around the disputed area.
 Integrity also covers how you represent capabilities. Claiming a credential
 you lack, inflating a result, or implying endorsement by a certification
 provider damages the community. OSCP and OSCP+ are credentials from OffSec;
-verify current details on the [official PEN-200 page](https://www.offsec.com/courses/pen-200/)
+verify current details on the [official OSCP page](https://www.offsec.com/)
 (page checked 27 Nov 2026 for branding context — verify before relying on any
 specific claim). Independent study resources such as this are not official
 material.
@@ -666,10 +666,10 @@ local applicability** before relying on any clause.
   27 Nov 2026).
 - **EC-Council Code of Ethics** — public guidance for certified professionals;
   verify at [eccouncil.org](https://www.eccouncil.org/) (checked 27 Nov 2026).
-- **OffSec PEN-200 / OSCP and OSCP+** — the official source for credential
+- **Official OSCP and OSCP+** — the official source for credential
   branding and program facts. The page was checked 27 Nov 2026 and presented
   both names; verify current details at
-  [offsec.com](https://www.offsec.com/courses/pen-200/). This is not official
+  [offsec.com](https://www.offsec.com/). This is not official
   course material.
 - **PTES (Penetration Testing Execution Standard)** — community framework whose
   engagement phases include pre-engagement interactions and RoE. Verify at

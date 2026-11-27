@@ -1,6 +1,6 @@
 # Report Writing & Evidence
 
-> **Independent, unofficial study resource.** OSCP, OSCP+, PEN-200, OffSec,
+> **Independent, unofficial study resource.** OSCP, OSCP+, OffSec,
 > Kali, and other credential or product names are trademarks of their owners.
 > This site is not affiliated with or endorsed by OffSec and contains no
 > official courseware, exam dumps, or reproduced labs. Everything here assumes
@@ -50,7 +50,7 @@ Four habits make that chain survive scrutiny:
   and say "this is wrong", not shrug at a wall of prose.
 
 > **Dated exam caveat — read this first.** As checked on **27 Nov 2026**,
-> OffSec's PEN-200 page presents OSCP and OSCP+ and is the authoritative place
+> OffSec's OSCP page presents OSCP and OSCP+ and is the authoritative place
 > for credential information, but it is **not** a stable specification of report
 > format, page limits, submission windows, grading rubric, permitted artifacts,
 > or delivery workflow. This article states **no** exam reporting requirement as
@@ -636,8 +636,8 @@ records, [Labs, CTFs & Cyber Ranges](labs-and-ranges.md).
 
 ## References and verification
 
-- **OffSec PEN-200 / OSCP and OSCP+ information** —
-  [offsec.com](https://www.offsec.com/courses/pen-200/), checked **27 Nov 2026**.
+- **Official OSCP and OSCP+ information** —
+  [offsec.com](https://www.offsec.com/), checked **27 Nov 2026**.
   Treat branding, eligibility, and program details as dated observations; verify
   the current exam guide and portal instructions for any report-format claim.
   This article states no exam requirement as permanent fact.

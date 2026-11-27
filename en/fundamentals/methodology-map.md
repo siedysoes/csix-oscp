@@ -1,6 +1,6 @@
 # Methodology Map: From Scope to Report
 
-> **Independent, unofficial study resource.** OSCP, OSCP+, PEN-200, OffSec,
+> **Independent, unofficial study resource.** OSCP, OSCP+, OffSec,
 > Kali, and other credential or product names are trademarks of their owners.
 > This site is not affiliated with or endorsed by them and contains no official
 > courseware, exam dumps, or reproduced labs. Everything here assumes a lab you
@@ -659,7 +659,7 @@ Holds/stops: [one line] | Next gate: [one line]
 - **MITRE ATT&CK** — a living knowledge base of adversary behaviour useful for
   structuring *defensive* reasoning; it is not a set of instructions. Record the
   snapshot date when citing it.
-- **OffSec PEN-200 page** — checked **27 Nov 2026**; it presents OSCP and OSCP+.
+- **official OffSec page** — checked **27 Nov 2026**; it presents OSCP and OSCP+.
   Program details change. Verify duration, format, validity, and renewal terms
   on the official page before making study or purchase decisions; this article
   asserts none of them as permanent fact.

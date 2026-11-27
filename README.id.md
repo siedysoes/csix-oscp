@@ -7,13 +7,13 @@
 [![CI](https://github.com/siedysoes/csix-oscp/actions/workflows/ci.yml/badge.svg)](https://github.com/siedysoes/csix-oscp/actions/workflows/ci.yml)
 [![Lisensi MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Pages](https://img.shields.io/badge/GitHub%20Pages-live-22d3ee)](https://siedysoes.github.io/csix-oscp/)
-[![OffSec](https://img.shields.io/badge/OffSec-OSCP%20%2F%20PEN--200-22d3ee)](https://www.offsec.com/courses/pen-200/)
+[![OffSec](https://img.shields.io/badge/OffSec-OSCP-22d3ee)](https://www.offsec.com/)
 
 `csix-oscp` adalah basis pengetahuan terstruktur tentang jalur **OffSec
-Certified Professional (OSCP)** dan pelatihan PEN-200 yang menyertainya.
+Certified Professional (OSCP)** dan pelatihan resmi yang menyertainya.
 Halaman kursus OffSec diperiksa **27 Nov 2026** dan menampilkan **OSCP** serta
 **OSCP+**. Rincian seperti format ujian, masa berlaku, dan perpanjangan dapat
-berubah, jadi verifikasi di [halaman resmi](https://www.offsec.com/courses/pen-200/)
+berubah, jadi verifikasi di [halaman resmi](https://www.offsec.com/)
 sebelum mengambil keputusan.
 
 Situs ini menjelaskan apa makna kredensial tersebut, bagaimana perbandingannya
@@ -29,14 +29,14 @@ studi kasus fiktif, latihan skenario beserta kunci jawaban, templat yang bisa
 disalin, glosarium, dan catatan verifikasi bertanggal. Materi ini dibuat untuk
 dipelajari, bukan dibaca sekilas.
 
-> ⚠️ **Sumber belajar independen.** OSCP, OSCP+, PEN-200, OffSec, Kali, dan
+> ⚠️ **Sumber belajar independen.** OSCP, OSCP+, OffSec, Kali, dan
 > nama kredensial atau produk lainnya adalah merek dagang milik pemiliknya.
 > Proyek ini **tidak resmi** serta **tidak berafiliasi atau didukung oleh
 > OffSec**. Tidak ada materi kursus resmi, reproduksi lab, *exam dumps*, atau
 > konten berhak cipta. Durasi ujian, jumlah soal, nilai lulus, harga, aturan
 > ulang, masa berlaku, angka CPE, dan bobot domain sengaja tidak dinyatakan
 > sebagai fakta permanen — verifikasi semuanya di
-> [offsec.com](https://www.offsec.com/courses/pen-200/).
+> [offsec.com](https://www.offsec.com/).
 >
 > 🛡️ **Hanya pengujian dengan otorisasi.** Panduan ini mengajarkan proses,
 > pertimbangan, bukti, pelaporan, dan pertahanan. **Tidak ada perintah,
@@ -58,7 +58,7 @@ dipelajari, bukan dibaca sekilas.
 
 | Artikel | Yang dipelajari |
 |---------|-----------------|
-| [Apa Itu OSCP](id/fundamentals/what-is-oscp.md) | Makna kredensial, merek terkini, dan siapa yang cocok |
+| [Apa Itu OSCP](id/fundamentals/what-is-oscp.md) | Makna kredensial, apa yang benar-benar dipelajari, dan siapa yang cocok |
 | [OSCP vs CEH, CPENT & OSCP+](id/fundamentals/oscp-vs-others.md) | Fokus, audiens, dan prasyarat — verifikasi ke tiap penerbit |
 | [Lingkup, Otorisasi & Etika](id/fundamentals/scope-and-ethics.md) | Aturan engagement, kondisi berhenti, privasi, dan izin tertulis |
 | [Peta Metodologi: Dari Lingkup ke Laporan](id/fundamentals/methodology-map.md) | Alur kerja menyeluruh secara konseptual |
@@ -67,9 +67,9 @@ dipelajari, bukan dibaca sekilas.
 
 | Artikel | Yang dipelajari |
 |---------|-----------------|
-| [Format Ujian & Domain OSCP](id/exam/exam-format.md) | Cara memverifikasi format terkini secara resmi, plus pemetaan tujuan PEN-200 |
+| [Format Ujian & Domain OSCP](id/exam/exam-format.md) | Cara memverifikasi format dan domain terkini secara resmi |
 | [Lab, CTF & Cyber Range](id/exam/labs-and-ranges.md) | Desain lab aman, isolasi, snapshot, dan pembersihan |
-| [Domain Inti: Linux, AD, Web, Binary](id/exam/core-domains.md) | Peta konsep dengan pertanyaan bukti dan catatan pertahanan |
+| [Domain Inti: Linux, AD, Web, Binary](id/exam/core-domains.md) | Apa yang dipelajari untuk OSCP, pertanyaan bukti, dan catatan pertahanan |
 | [Penulisan Laporan & Bukti](id/exam/report-and-evidence.md) | Mengubah pengamatan menjadi bukti dan laporan yang jelas |
 | [Rencana Belajar Praktis](id/exam/study-plan.md) | Rutinitas berbasis catatan, latihan terarah, dan penulisan laporan |
 | [Biaya, Masa Berlaku & CPD](id/exam/cost-validity.md) | Komponen biaya serta catatan masa berlaku dan pendidikan lanjutan |
@@ -139,6 +139,6 @@ satu bagian `## Lihat juga` dengan tautan relatif di akhir.
 ## Lisensi
 
 MIT — lihat [LICENSE](LICENSE). Materi boleh dipelajari, dibagikan, dan
-diadaptasi dengan atribusi. OSCP, OSCP+, PEN-200, dan OffSec adalah merek
+diadaptasi dengan atribusi. OSCP, OSCP+, dan OffSec adalah merek
 dagang pemiliknya; proyek ini sumber belajar independen dan tidak resmi.
 Berlatih hanya dengan otorisasi.

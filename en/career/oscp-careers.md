@@ -1,6 +1,6 @@
 # Careers After OSCP
 
-> **Independent, unofficial study resource.** OSCP, OSCP+, PEN-200, OffSec,
+> **Independent, unofficial study resource.** OSCP, OSCP+, OffSec,
 > Kali, CEH, CPENT and other names are trademarks of their owners. This site is
 > not affiliated with any issuer and contains no official courseware, exam
 > dumps, or reproduced labs. All activity assumes a lab you own or a system
@@ -14,7 +14,7 @@ decision**: can we trust this person with a client's scope, a change window, and
 a report that may drive expensive remediation? The real interview question is
 *what will you do when the situation is ambiguous and someone is watching?*
 
-When the OffSec PEN-200 page was checked on **27 Nov 2026**, it presented both
+When the official OffSec page was checked on **27 Nov 2026**, it presented both
 **OSCP** (described as a lifetime credential) and **OSCP+** (a time-limited
 designation with renewal paths). Treat this as a **dated observation**, not a
 permanent fact; verify status and renewal on the official page. This article
@@ -625,7 +625,7 @@ Companion pages with exact titles on the published site:
 
 ## References and verification
 
-- **OffSec PEN-200 / certification pages** — check the current presentation of
+- **Official OffSec certification pages** — check the current presentation of
   OSCP and OSCP+, including lifetime versus time-limited status and renewal:
   [offensive-security.com](https://www.offensive-security.com/) and
   [offsec.com](https://www.offsec.com/). When checked on **27 Nov 2026**, both

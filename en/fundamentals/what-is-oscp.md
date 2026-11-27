@@ -1,6 +1,6 @@
 # What Is OSCP
 
-> **Independent, unofficial study resource.** OSCP, OSCP+, PEN-200, OffSec,
+> **Independent, unofficial study resource.** OSCP, OSCP+, OffSec,
 > Kali, and other credential or product names are trademarks of their respective
 > owners. This site is not affiliated with, endorsed by, or connected to
 > OffSec. It contains no official courseware, no lab reproductions, no exam
@@ -18,7 +18,7 @@
 
 After working through this article you should be able to:
 
-1. State, in a dated and qualified way, what OffSec's PEN-200 page presented
+1. State, in a dated and qualified way, what OffSec's OSCP page presented
    about OSCP and OSCP+ when checked on 27 Nov 2026.
 2. Explain the difference between a **practical benchmark** and **theoretical
    knowledge**, and say which kind of claim each can support.
@@ -41,9 +41,9 @@ never enrol. A badge is easy to repeat badly and hard to describe precisely.
 
 ## The short answer, and why the longer one matters
 
-**OSCP** is a hands-on offensive-security credential associated with OffSec's
-**PEN-200** training. It represents a claim that the holder worked through a
-practical benchmark: in a controlled, authorized lab, investigate systems,
+**OSCP** is a hands-on offensive-security credential earned through an
+official practical training path. It represents a claim that the holder worked
+through a practical benchmark: in a controlled, authorized lab, investigate systems,
 form and test hypotheses, document observations, and communicate a defensible
 result. The emphasis is on *doing* under constraints, not reciting definitions.
 
@@ -55,13 +55,13 @@ demonstrated persistence and method in a lab setting". It cannot prove they are
 qualified to work unsupervised on your production network, understand your
 risk appetite, or have authority to test anything.
 
-Second, the brand moves. When the PEN-200 page was checked on **27 Nov 2026**,
+Second, the brand moves. When the OSCP page was checked on **27 Nov 2026**,
 it presented **OSCP** and **OSCP+** side by side and described a distinction in
 longevity and renewal. That is a **dated observation**, not a permanent
 entitlement. Exam logistics, pricing, validity wording, renewal paths,
 continuing-education figures, and domain weighting are deliberately not
-restated here as fact. Verify them on the [official PEN-200
-page](https://www.offsec.com/courses/pen-200/) on the date you decide.
+restated here as fact. Verify them on the [official OSCP
+page](https://www.offsec.com/) on the date you decide.
 
 Third, the market is loud. Vendor pages use phrases such as "professionally
 recognized"; learner stories describe personal journeys; sellers publish scores
@@ -78,6 +78,39 @@ A defensible one-sentence answer:
 
 Keep all three clauses. Most bad advice comes from dropping one.
 
+## What you will actually study
+
+Searchers rarely want a trademark summary; they want to know what the work is
+made of. A fair answer is a set of **technical questions you can answer** and
+**artefacts you can produce**, not a list of tool names. Every area below is
+framed as concept → evidence → defensive lesson. The mechanics belong to official
+training and to labs you own; this site stays with the judgement around them.
+
+| Study area | Technical idea you should understand | Artefact that shows learning | Defensive lesson |
+|---|---|---|---|
+| Scope and rules | Asset inventory, authorised segments, exclusions, written permission, STOP and ESCALATE gates | Dated scope note, source-labelled asset register, exclusion list | Ownership and boundaries are decided before activity, not after |
+| Networking basics | TCP/IP, DNS, routing, common service roles, segmentation, and why reachability changes impact | Annotated network diagram and service inventory | Segmentation, monitored egress, documented jump points |
+| Enumeration and assessment | Service and version observations are leads; prerequisites and assumptions turn a lead into a hypothesis | Hypothesis table labelling observation, inference, and confidence | Configuration and patch baselines make leads less ambiguous |
+| Linux systems | Users, groups, ownership, permission bits, process identity, service configuration, and policy exceptions; namespaces and cgroups as partial boundaries | Identity/permission map with claims labelled by source | Narrow service identities, reviewed delegation, baseline alerts |
+| Windows and Active Directory | Identity, group nesting, delegated rights, trust direction, credential lifetime, and tiered administration | Dated delegation map and a written identity-to-resource chain | Fewer privileged accounts, short-lived service credentials, protected logs |
+| Web applications | Where browser input crosses into server-side decisions; authentication, authorisation, and session state are separate controls | Data-flow sketch and a control inventory | Server-side validation, contextual encoding, per-role authorisation |
+| Passwords and cryptography | Password policy, salting and hashing, MFA, credential reuse, and how one secret changes blast radius | Credential-lifecycle note and a password-policy review | Unique credentials, MFA, short-lived secrets |
+| Binary and memory basics | Exact build, hashes, toolchain metadata, mitigations such as ASLR/DEP, and crash telemetry as evidence | Artefact hash record, versions, and a labelled inference log | Current toolchains, SBOM, advisory tracking, release-linked telemetry |
+| Cloud and reachability | Shared responsibility, identity boundaries, narrow roles, and approved segments in a cloud lab | Responsibility matrix and teardown record | Explicit ownership, narrow roles, logged administrative actions |
+| Evidence and reporting | Timestamp, source, claim confidence, limitation, and a reviewable finding template | Evidence log plus a QA-checked report | Reports become remediation input, not stories |
+
+```
+scope -> observe -> hypothesise -> check in own lab -> record -> report
+   ^          ^            ^              ^           ^         |
+   +--------- STOP / ESCALATE gates apply at every arrow -------+
+```
+
+If you can fill the third column without a command list, you have the portable
+part of OSCP preparation. For the conceptual detail behind each row, see
+[Core Domains: Linux, AD, Web, Binary](../exam/core-domains.md); for safe
+practice, see [Labs, CTFs & Cyber Ranges](../exam/labs-and-ranges.md); for the
+writing standard, see [Report Writing & Evidence](../exam/report-and-evidence.md).
+
 ---
 
 ## A dated brand snapshot: 27 Nov 2026
@@ -87,7 +120,7 @@ specific observation, not a syllabus, contract, or prediction.
 
 | Layer | What the check supports | How to treat it |
 |---|---|---|
-| Training name | The page presented `PEN-200: Penetration Testing with Kali Linux` as a hands-on course. | A course title; verify current wording. |
+| Training name | The page presents an official hands-on training path. | Course wording changes; verify it yourself. |
 | Credential name | The page presented **OSCP** and **OSCP+** together. | A dated brand observation; do not merge the names casually. |
 | Name history | The page indicated the certification was previously *Offensive Security Certified Professional*. | Historical context only. |
 | Skill description | It described identifying vulnerabilities, exploiting lab systems, and gathering evidence for proof of work. | High-level intent, not a procedure. |
@@ -352,7 +385,7 @@ shares a laptop, and has never written a formal finding. She collects coupons
 before deciding what she wants.
 
 **Decisions.** She writes the goal first: "produce one defensible assessment
-report under a written scope". She checks the official PEN-200 page, records the
+report under a written scope". She checks the official OSCP page, records the
 date, and labels the seller's phrase marketing. She chooses lab practice plus
 report writing and writes a one-page scope for her own lab. Each week she
 produces one artifact: inventory, hypothesis table, neutral finding, severity
@@ -600,7 +633,7 @@ Re-check reminder:            [before payment or public claim]
 
 | Date | Exact page checked | Name or claim | Result seen | Confidence | Checked by |
 |---|---|---|---|---|---|
-| 27 Nov 2026 | OffSec PEN-200 course page | OSCP / OSCP+ branding | Both presented; logistics not reproduced here | High for observation | [your name] |
+| 27 Nov 2026 | OffSec course page | OSCP / OSCP+ branding | Both presented; logistics not reproduced here | High for observation | [your name] |
 
 ### Lab artifact checklist
 
@@ -644,9 +677,9 @@ share as official material.
 
 | Term | Plain-language meaning |
 |---|---|
-| **OSCP** | Hands-on offensive-security credential associated with PEN-200; exact terms must be verified officially. |
+| **OSCP** | Hands-on offensive-security credential; exact terms must be verified officially. |
 | **OSCP+** | Name presented alongside OSCP on the 27 Nov 2026 page; treat the distinction as dated. |
-| **PEN-200** | Training course whose page is the primary source for current branding. |
+| **Official training** | The vendor's hands-on path linked from the certification page; verify its current name. |
 | **Practical benchmark** | Bounded exercise sampling what a person can do, not what they can recall. |
 | **Theoretical knowledge** | Concepts and models that explain why things work, not proof of safe practice. |
 | **Claim** | A statement needing support before repetition. |
@@ -665,8 +698,8 @@ share as official material.
 
 ## References and verification
 
-- OffSec, *PEN-200: Penetration Testing with Kali Linux* —
-  [offsec.com/courses/pen-200/](https://www.offsec.com/courses/pen-200/).
+- OffSec, *official training page* —
+  [offsec.com](https://www.offsec.com/).
   Checked **27 Nov 2026**. Primary source for the OSCP / OSCP+ branding
   observation. Exam logistics, pricing, validity wording, renewal paths,
   continuing-education figures, and domain information are not reproduced as

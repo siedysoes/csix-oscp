@@ -1,10 +1,10 @@
 # Karier Setelah OSCP
 
-> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, PEN-200, OffSec, Kali, dan nama kredensial atau produk lainnya adalah merek dagang pemiliknya. Situs ini tidak berafiliasi dengan mereka, tidak memuat materi kursus resmi, bocoran soal, atau laboratorium reproduksi. Setiap aktivitas yang dibahas mengandaikan laboratorium milik sendiri atau sistem dengan **izin tertulis eksplisit**. Fokusnya: **proses, pertimbangan, bukti, dan pertahanan** — tanpa perintah, payload, langkah eksploitasi, eskalasi hak, penghindaran deteksi, pivoting, atau weaponisasi. Edukasi ini **bukan nasihat hukum, keuangan, pajak, maupun regulasi**.
+> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, OffSec, Kali, dan nama kredensial atau produk lainnya adalah merek dagang pemiliknya. Situs ini tidak berafiliasi dengan mereka, tidak memuat materi kursus resmi, bocoran soal, atau laboratorium reproduksi. Setiap aktivitas yang dibahas mengandaikan laboratorium milik sendiri atau sistem dengan **izin tertulis eksplisit**. Fokusnya: **proses, pertimbangan, bukti, dan pertahanan** — tanpa perintah, payload, langkah eksploitasi, eskalasi hak, penghindaran deteksi, pivoting, atau weaponisasi. Edukasi ini **bukan nasihat hukum, keuangan, pajak, maupun regulasi**.
 
-> **Catatan status kredensial.** Saat ditinjau **27 Nov 2026**, halaman PEN-200 OffSec menampilkan **OSCP** dan **OSCP+** dengan pengertian berbeda (OSCP seumur hidup; OSCP+ berjangka dengan jalur pembaruan). Itu **pengamatan bertanggal**, bukan fakta permanen. Jangan menyatakan durasi ujian, jumlah soal, nilai kelulusan, harga, aturan ulang, masa berlaku, angka CPE, atau bobot domain tanpa kutipan resmi bertanggal; lebih baik minta verifikasi ke halaman resmi. Statistik karier vendor adalah **klaim pemasaran**, bukan jaminan penempatan atau penghasilan.
+> **Catatan status kredensial.** Saat ditinjau **27 Nov 2026**, halaman resmi OffSec menampilkan **OSCP** dan **OSCP+** dengan pengertian berbeda (OSCP seumur hidup; OSCP+ berjangka dengan jalur pembaruan). Itu **pengamatan bertanggal**, bukan fakta permanen. Jangan menyatakan durasi ujian, jumlah soal, nilai kelulusan, harga, aturan ulang, masa berlaku, angka CPE, atau bobot domain tanpa kutipan resmi bertanggal; lebih baik minta verifikasi ke halaman resmi. Statistik karier vendor adalah **klaim pemasaran**, bukan jaminan penempatan atau penghasilan.
 
-Sertifikat membantu orang membaca CV Anda. Itu saja. Karier dibangun dari pekerjaan yang bisa Anda ceritakan jujur, keputusan yang bisa Anda pertanggungjawabkan, dan orang yang bersedia menjamin cara kerja Anda. Pertanyaan di wawancara bukan *"apakah Anda pernah menempuh PEN-200?"*, melainkan: *"apa yang Anda lakukan ketika aturannya tidak lengkap dan ada yang mengawasi?"*
+Sertifikat membantu orang membaca CV Anda. Itu saja. Karier dibangun dari pekerjaan yang bisa Anda ceritakan jujur, keputusan yang bisa Anda pertanggungjawabkan, dan orang yang bersedia menjamin cara kerja Anda. Pertanyaan di wawancara bukan *"apakah Anda pernah menempuh OSCP?"*, melainkan: *"apa yang Anda lakukan ketika aturannya tidak lengkap dan ada yang mengawasi?"*
 
 Artikel ini memetakan peran, apa yang dinilai pemberi kerja, cara membaca lowongan, cara menyusun narasi dari kerja nyata, dan rencana transisi bergerbang. Tidak ada angka penghasilan di sini — data itu cepat berubah dan lebih tepat diambil dari lowongan aktual di wilayah Anda.
 
@@ -189,7 +189,7 @@ Cabang **STOP** paling sering diabaikan: jika belum bisa menyebut batas, pemilik
 
 | Tingkat klaim | Yang boleh Anda katakan | Bukti pendukung | Risiko berlebihan |
 |---|---|---|---|
-| Pernah belajar | "Saya menempuh jalur PEN-200 pada [tahun]" | Catatan belajar bertanggal yang Anda simpan sendiri | Menyiratkan status kredensial tertentu tanpa verifikasi |
+| Pernah belajar | "Saya menempuh jalur OSCP pada [tahun]" | Catatan belajar bertanggal yang Anda simpan sendiri | Menyiratkan status kredensial tertentu tanpa verifikasi |
 | Pernah berlatih | "Saya mengerjakan latihan laboratorium berbatas" | Catatan lab berisi lingkup, tanggal, dan kondisi penghentian | Menyajikan lab sebagai engagement klien |
 | Pernah menghasilkan | "Saya menulis laporan penilaian singkat di laboratorium" | Laporan tersanitasi berisi temuan, pemilik, dan syarat uji ulang | Menyembunyikan bahwa lingkungannya sintetis |
 | Pernah ditinjau | "Rekan meninjau laporan saya, lalu saya revisi" | Komentar tinjauan dan riwayat revisi | Mengutip peninjau tanpa izin |
@@ -197,7 +197,7 @@ Cabang **STOP** paling sering diabaikan: jika belum bisa menyebut batas, pemilik
 
 Aturan praktisnya: **sebutkan tahun dan status** bila kredensial disebut, atau hilangkan kredensial dan biarkan artefak berbicara; **minta izin** sebelum mengutip peninjau; **pisahkan yang dibayar dan yang dilatih** sebelum ditanya; dan **perbarui cerita, bukan trofi**, dengan bukti baru tiap bulan.
 
-Ketika perekrut bertanya apakah Anda "bersertifikat OSCP", jawaban aman: *"Saya menyelesaikan jalur PEN-200 pada [tahun]. Untuk status OSCP atau OSCP+ saat ini saya merujuk ke halaman resmi OffSec; yang bisa saya tunjukkan adalah tiga artefak berlingkup ini."* Jawaban itu menjaga kepercayaan dan mengarahkan ke bukti. Hindari angka ujian yang belum diverifikasi.
+Ketika perekrut bertanya apakah Anda "bersertifikat OSCP", jawaban aman: *"Saya menyelesaikan jalur OSCP pada [tahun]. Untuk status OSCP atau OSCP+ saat ini saya merujuk ke halaman resmi OffSec; yang bisa saya tunjukkan adalah tiga artefak berlingkup ini."* Jawaban itu menjaga kepercayaan dan mengarahkan ke bukti. Hindari angka ujian yang belum diverifikasi.
 
 Struktur kartu cerita yang dipakai di sisa artikel: **situasi → batas → pertanyaan → pengamatan → kesimpulan → keputusan → keterbatasan → artefak → masukan**. Latih menceritakannya dengan suara keras sampai Anda mampu berhenti di bagian keterbatasan tanpa terasa canggung.
 
@@ -271,7 +271,7 @@ Bayangkan lowongan *Analis VAPT Junior*: "2 tahun pengalaman konsultasi, OSCP at
 | Frasa persis | Tafsir | Bukti yang saya punya | Kesenjangan | Pertanyaan |
 |---|---|---|---|---|
 | "2 tahun pengalaman konsultasi" | Bisa berarti pelayanan klien; bisa menerima pekerjaan sebelahnya | Dua tahun triase internal dan satu laporan lab | Belum ada engagement klien | "Apakah pekerjaan kerentanan internal dihitung sebagai bukti relevan?" |
-| "OSCP atau setara" | Kemungkinan penyaring kata kunci | Jalur PEN-200 selesai pada [tahun], catatan bertanggal | Status kredensial belum saya verifikasi ulang | "Keterampilan mana dari latar itu yang paling dibutuhkan, dan bagaimana saya menyebut statusnya?" |
+| "OSCP atau setara" | Kemungkinan penyaring kata kunci | Jalur OSCP selesai pada [tahun], catatan bertanggal | Status kredensial belum saya verifikasi ulang | "Keterampilan mana dari latar itu yang paling dibutuhkan, dan bagaimana saya menyebut statusnya?" |
 | "membantu penentuan lingkup" | Cocok untuk pembelajar terstruktur | Daftar periksa lingkup dari kerja lab | Belum ada lingkup klien tertandatangani | "Siapa yang menandatangani otorisasi dan siapa yang meninjau draf saya?" |
 | "bersedia perjalanan dinas" | Frekuensi dan jendela belum jelas | Tidak ada | Detail jadwal | "Seberapa sering, dan apakah jendela pengujian disepakati tertulis?" |
 | "menghasilkan laporan yang jelas" | Ini syarat bukti utama | Satu laporan lab yang sudah ditinjau | Belum ada pembaca nonteknis | "Boleh saya melihat gaya deliverable sebelum melamar?" |
@@ -315,7 +315,7 @@ Latih keputusan dengan suara keras sebelum membuka kunci. Jawaban baik berisi pe
 
 ### Set A — Membaca lowongan
 
-**Q1.** Lowongan menulis "OSCP wajib". Anda menempuh PEN-200 beberapa tahun lalu dan tidak bisa memastikan statusnya. Apa yang Anda tulis?
+**Q1.** Lowongan menulis "OSCP wajib". Anda menempuh OSCP beberapa tahun lalu dan tidak bisa memastikan statusnya. Apa yang Anda tulis?
 
 **Q2.** Lowongan meminta "3 tahun penetration testing". Anda punya tiga tahun di SOC termasuk dukungan penilaian, tanpa jabatan konsultan. Bagaimana menanggapi?
 
@@ -326,7 +326,7 @@ Latih keputusan dengan suara keras sebelum membuka kunci. Jawaban baik berisi pe
 <details>
 <summary>Kunci jawaban — Set A</summary>
 
-**A1.** Verifikasi penerbit; tulis "menyelesaikan jalur PEN-200 pada [tahun]" atau tunjukkan artefak. Tanyakan apakah bukti setara diterima.
+**A1.** Verifikasi penerbit; tulis "menyelesaikan jalur OSCP pada [tahun]" atau tunjukkan artefak. Tanyakan apakah bukti setara diterima.
 
 **A2.** Jangan ganti label SOC. Sebut triase, eskalasi, serah terima, dukungan penilaian; tanyakan apakah dihitung.
 
@@ -401,7 +401,7 @@ Latih keputusan dengan suara keras sebelum membuka kunci. Jawaban baik berisi pe
 
 **A15.** Tolak sampai ada otorisasi tertulis, lingkup, kontak, dan kondisi penghentian. Tawarkan contoh berlab. Ini bukan nasihat hukum; periksa aturan setempat.
 
-**A16.** Katakan: "Saya menyelesaikan jalur PEN-200 pada [tahun]; status terkini saya rujuk ke halaman resmi. Yang bisa saya tunjukkan adalah artefak berikut…"
+**A16.** Katakan: "Saya menyelesaikan jalur OSCP pada [tahun]; status terkini saya rujuk ke halaman resmi. Yang bisa saya tunjukkan adalah artefak berikut…"
 
 </details>
 
@@ -498,7 +498,7 @@ Halaman pendamping dengan judul persis pada situs publik:
 
 ## Referensi dan verifikasi
 
-- **Halaman PEN-200 dan katalog OffSec** — verifikasi status OSCP/OSCP+ dan ketentuan terkini di [offensive-security.com](https://www.offensive-security.com/) serta halaman sertifikasi resminya. Saat ditinjau 27 Nov 2026 keduanya berpengertian berbeda; jangan mengutip angka ujian, harga, atau masa berlaku tanpa sumber bertanggal.
+- **Halaman resmi OffSec dan katalog OffSec** — verifikasi status OSCP/OSCP+ dan ketentuan terkini di [offensive-security.com](https://www.offensive-security.com/) serta halaman sertifikasi resminya. Saat ditinjau 27 Nov 2026 keduanya berpengertian berbeda; jangan mengutip angka ujian, harga, atau masa berlaku tanpa sumber bertanggal.
 - **NIST NICE Cybersecurity Workforce Framework (SP 800-181)** — rujukan publik untuk menggambarkan keluarga pekerjaan keamanan; periksa revisi terkini sebelum mengutipnya.
 - **NIST SP 800-115, *Technical Guide to Information Security Testing and Assessment*** — rujukan proses umum; cek status terkini dan dokumen penggantinya.
 - **OWASP ASVS dan OWASP Testing Guide** — rujukan aplikasi web untuk membingkai kualitas temuan; pastikan rilis terbaru sebelum memakai daftar periksa.

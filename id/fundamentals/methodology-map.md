@@ -1,6 +1,6 @@
 # Peta Metodologi: Dari Lingkup ke Laporan
 
-> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, PEN-200, OffSec, Kali, dan nama kredensial atau produk lainnya adalah merek dagang milik pemiliknya. Situs ini tidak berafiliasi dengan OffSec, tidak memuat materi kursus resmi, bocoran soal, maupun reproduksi laboratorium. Halaman PEN-200 OffSec ditinjau **27 Nov 2026** dan menampilkan **OSCP** serta **OSCP+**; rincian seperti format ujian, masa berlaku, dan perpanjangan dapat berubah, jadi verifikasi sendiri di [halaman resmi](https://www.offsec.com/courses/pen-200/). Artikel ini edukatif dan **bukan nasihat hukum**, keuangan, pajak, maupun regulasi.
+> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, OffSec, Kali, dan nama kredensial atau produk lainnya adalah merek dagang milik pemiliknya. Situs ini tidak berafiliasi dengan OffSec, tidak memuat materi kursus resmi, bocoran soal, maupun reproduksi laboratorium. Halaman resmi OffSec ditinjau **27 Nov 2026** dan menampilkan **OSCP** serta **OSCP+**; rincian seperti format ujian, masa berlaku, dan perpanjangan dapat berubah, jadi verifikasi sendiri di [halaman resmi](https://www.offsec.com/). Artikel ini edukatif dan **bukan nasihat hukum**, keuangan, pajak, maupun regulasi.
 
 > **Batas artikel ini.** Setiap aktivitas yang dibayangkan di sini mengandaikan laboratorium milik sendiri atau sistem dengan **izin tertulis eksplisit**. Fokusnya adalah **untuk apa sebuah fase ada**, keputusan apa yang diambil, dan bukti apa yang sah — bukan cara melakukan serangan. Tidak ada perintah, payload, langkah eksploitasi, resep eskalasi hak, teknik penghindaran deteksi, prosedur pivoting, atau weaponisasi. Jika sebuah fase perlu diterjemahkan menjadi tindakan teknis, lakukan itu hanya di lingkungan yang disetujui dan sesuai kebijakan pemilik sistem.
 
@@ -503,7 +503,7 @@ Baris status harian yang ringkas berisi lima hal: **fase, kemajuan, keputusan te
 
 ## Referensi dan verifikasi
 
-- **OffSec — halaman PEN-200** ([offsec.com](https://www.offsec.com/courses/pen-200/)). Diperiksa **27 Nov 2026**; saat itu menampilkan OSCP dan OSCP+. Gunakan hanya sebagai penanda status kredensial. Jangan menyatakan durasi ujian, jumlah soal, nilai lulus, biaya, aturan ulang, masa berlaku, angka CPE, atau bobot domain sebagai fakta tanpa mengutip halaman resmi bertanggal.
+- **OffSec — halaman resmi OffSec** ([offsec.com](https://www.offsec.com/)). Diperiksa **27 Nov 2026**; saat itu menampilkan OSCP dan OSCP+. Gunakan hanya sebagai penanda status kredensial. Jangan menyatakan durasi ujian, jumlah soal, nilai lulus, biaya, aturan ulang, masa berlaku, angka CPE, atau bobot domain sebagai fakta tanpa mengutip halaman resmi bertanggal.
 - **NIST SP 800-115**, *Technical Guide to Information Security Testing and Assessment* — rujukan umum untuk ide perencanaan dan dokumentasi pengujian. Periksa revisi atau dokumen penerus yang berlaku sebelum menjadikannya kewajiban.
 - **PTES** (*Penetration Testing Execution Standard*) — kerangka berorientasi fase yang berguna untuk memetakan tahapan. Susunannya dapat berubah; lihat versi yang saat ini dipublikasikan, jangan mengandalkan ingatan.
 - **OWASP ASVS** dan **OWASP Testing Guide** — rujukan berfokus aplikasi web untuk menyusun pertanyaan dan kriteria bukti. Cek rilis terkini dan jangan mencampur versi lama dan baru dalam satu laporan.

@@ -1,6 +1,6 @@
 # Biaya, Masa Berlaku & CPD
 
-> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, PEN-200, OffSec,
+> **Sumber belajar independen dan tidak resmi.** OSCP, OSCP+, OffSec,
 > Kali, dan nama kredensial atau produk lainnya adalah merek dagang milik
 > pemiliknya. Situs ini tidak berafiliasi dengan atau didukung oleh OffSec,
 > tidak memuat materi kursus resmi, bocoran soal, maupun reproduksi laboratorium.
@@ -46,7 +46,7 @@ domain sebagai kebenaran tetap. Jika halaman resmi memuat angka, bacalah pada
 hari Anda memutuskan, lalu catat sumber dan tanggalnya.
 
 Ada satu pengamatan bertanggal yang perlu ditempatkan dengan hati-hati.
-Halaman PEN-200 OffSec yang diperiksa **27 Nov 2026** menampilkan dua nama:
+Halaman resmi OffSec yang diperiksa **27 Nov 2026** menampilkan dua nama:
 **OSCP** dan **OSCP+**. Pada pengamatan itu, OSCP ditampilkan dengan keterangan
 seumur hidup, sementara OSCP+ ditampilkan sebagai sebutan berjangka yang
 memiliki jalur perpanjangan. Itu **deskripsi tentang apa yang terlihat pada
@@ -62,7 +62,7 @@ dan bersumber sebelum menganggarkan apa pun.
 
 Titik awal resmi:
 
-- [Halaman program PEN-200 OffSec](https://www.offsec.com/courses/pen-200/) —
+- [Halaman program resmi OffSec](https://www.offsec.com/) —
   tempat memulai pengecekan program dan nama kredensial yang ditawarkan.
 - [Situs resmi OffSec](https://www.offsec.com/) — pintu masuk ke halaman
   kebijakan, bantuan, dan kanal kontak resmi. Ikuti tautan dari sana.
@@ -280,7 +280,7 @@ tujuan awal. Berhenti juga bisa menjadi disiplin.
 
 Bagian ini memisahkan **apa yang terlihat** dari **apa yang dijamin**.
 
-Pada pengecekan halaman PEN-200 OffSec tanggal **27 Nov 2026**, halaman itu
+Pada pengecekan halaman resmi OffSec tanggal **27 Nov 2026**, halaman itu
 menampilkan **OSCP** dan **OSCP+**. OSCP ditampilkan dengan keterangan seumur
 hidup; OSCP+ ditampilkan sebagai sebutan berjangka dengan jalur perpanjangan.
 Itu ringkasan pengamatan, bukan salinan ketentuan resmi, bukan pula pernyataan
@@ -747,7 +747,7 @@ Keputusan:                       [lanjut / tunda / berhenti]
 
 ## Referensi dan verifikasi
 
-- **[Halaman program PEN-200 OffSec](https://www.offsec.com/courses/pen-200/)** —
+- **[Halaman program resmi OffSec](https://www.offsec.com/)** —
   titik awal pengecekan nama kredensial. Diperiksa **27 Nov 2026**; menampilkan
   OSCP dan OSCP+. Buka kembali saat memutuskan karena isi dapat berubah.
 - **[Situs resmi OffSec](https://www.offsec.com/)** — halaman kebijakan,
